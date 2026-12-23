@@ -106,6 +106,8 @@ export interface AlphaGenomeResult {
   avi_quantile?: number | null;
   avi_raw?: number | null;
   top_percentile?: number | null;
+  /** Percentile rank in [0,100]: 99.9 = scores above 99.9% of variants. */
+  percentile_rank?: number | null;
   top_modality?: string | null;
   features: AlphaGenomeFeature[];
   v2_scores?: AlphaGenomeV2Score[];

@@ -18,6 +18,7 @@ from app.services.atlas_parsing import (
     extract_avi_score,
     extract_feature_importance,
     quantile_to_percentile,
+    quantile_to_rank,
     summarize_atlas,
 )
 
@@ -27,11 +28,36 @@ class FakeIndex(list):
 
 
 class FakeVar:
+    """Stand-in with no usable columns; names live on the index."""
+
     def __init__(self, names):
         self.index = FakeIndex(names)
 
     def __getitem__(self, key):
         raise KeyError(key)
+
+
+class AtlasVar:
+    """Mirrors what Atlas actually returns: a default integer index plus a
+    'name' column carrying the real feature names."""
+
+    def __init__(self, names):
+        self.index = FakeIndex(range(len(names)))
+        self._cols = {"name": list(names), "strand": ["."] * len(names)}
+
+    @property
+    def columns(self):
+        return list(self._cols)
+
+    def __getitem__(self, key):
+        return self._cols[key]
+
+
+class AtlasAnnData:
+    def __init__(self, X, names, quantiles=None):
+        self.X = X
+        self.var = AtlasVar(names)
+        self.layers = {"quantiles": quantiles} if quantiles is not None else {}
 
 
 class FakeAnnData:
@@ -147,3 +173,60 @@ def test_old_attribute_access_pattern_would_have_failed():
     assert getattr(resp, "avi_score", None) is None
     assert (getattr(resp, "feature_importance", {}) or {}) == {}
     assert summarize_atlas(resp)["avi_raw"] is not None
+
+
+ATLAS_FEATURE_NAMES = [
+    "MERGED_SPLICING", "MAX_ABS_ATAC", "MAX_ABS_CONTACT_MAPS", "MAX_ABS_DNASE",
+    "MAX_ABS_CHIP_TF", "MAX_ABS_CHIP_HISTONE", "MAX_ABS_CAGE", "MAX_ABS_PROCAP",
+    "MAX_ABS_RNA_SEQ", "MAX_ABS_POLYADENYLATION", "ALPHAMISSENSE",
+    "CACTUS_241_WAY", "PROTEIN_TERMINATION", "START_LOST", "STOP_LOST",
+    "PHASTCONS_470_WAY", "IS_INSERTION", "IS_DELETION",
+]
+
+
+def test_feature_names_come_from_the_name_column_not_the_index():
+    """Regression: Atlas ships a default integer index beside a 'name' column.
+    Reading the index turned 'ALPHAMISSENSE' into '10'."""
+    importances = [0.0] * 18
+    importances[10] = 0.91  # ALPHAMISSENSE
+    resp = {AVI_FEATURE_SCORER: AtlasAnnData([importances], ATLAS_FEATURE_NAMES)}
+    feats = extract_feature_importance(resp)
+    assert feats[0]["modality"] == "ALPHAMISSENSE"
+    assert not feats[0]["modality"].isdigit()
+
+
+def test_top_modality_is_a_name_for_a_full_atlas_response():
+    importances = [0.0] * 18
+    importances[11] = -1.4  # CACTUS_241_WAY
+    resp = {
+        AVI_SCORER: AtlasAnnData([[1.85]], ["AVI_SCORE"], quantiles=[[0.99956]]),
+        AVI_FEATURE_SCORER: AtlasAnnData([importances], ATLAS_FEATURE_NAMES),
+    }
+    s = summarize_atlas(resp)
+    assert s["top_modality"] == "CACTUS_241_WAY"
+    assert s["percentile_rank"] == 99.956
+    assert s["top_percentile"] == 0.044
+
+
+def test_numeric_labels_are_rejected_as_names():
+    """A var whose only candidate labels are digits must not be used."""
+    resp = {AVI_FEATURE_SCORER: AtlasAnnData([[0.5, 0.2]], ["0", "1"])}
+    feats = extract_feature_importance(resp)
+    assert [f["modality"] for f in feats] == ["feature_0", "feature_1"]
+
+
+@pytest.mark.parametrize(
+    "quantile,rank",
+    [(0.99956, 99.956), (0.01197, 1.197), (0.5, 50.0), (None, None), (-0.1, None)],
+)
+def test_quantile_to_rank(quantile, rank):
+    assert quantile_to_rank(quantile) == rank
+
+
+def test_low_scoring_variant_is_not_described_as_top_ranked():
+    """PCSK9 variants came back at quantile ~0.012; rendering that as
+    'top 98.8%' would read as strong while meaning the opposite."""
+    resp = {AVI_SCORER: AtlasAnnData([[-0.19]], ["AVI_SCORE"], quantiles=[[0.01197]])}
+    s = summarize_atlas(resp)
+    assert s["percentile_rank"] == 1.197
+    assert s["percentile_rank"] < 50

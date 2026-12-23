@@ -276,6 +276,7 @@ def enrich_locus(sym: str, api_key: str, scan_window: int) -> bool:
             "avi_raw": summary["avi_raw"],
             "avi_quantile": summary["avi_quantile"],
             "top_percentile": summary["top_percentile"],
+            "percentile_rank": summary["percentile_rank"],
             "top_modality": summary["top_modality"],
             "features": summary["features"],
             "v2_scores": v2_summary,

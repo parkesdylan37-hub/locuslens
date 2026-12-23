@@ -62,30 +62,52 @@ def _flatten(matrix: Any) -> list[float]:
     return [v for v in (_as_float(x) for x in flat) if v is not None]
 
 
+#: Columns of ``.var`` that may carry human-readable feature names, in
+#: preference order. Atlas uses ``name``; the others cover related responses.
+NAME_COLUMNS = ("name", "track_name", "modality", "feature", "output_type")
+
+
+def _usable_labels(values: Any, width: int) -> list[str] | None:
+    """Return labels only if they match ``width`` and actually name something.
+
+    A purely numeric set of labels is a positional index, not a name, and
+    using it silently turns 'ALPHAMISSENSE' into '10'.
+    """
+    try:
+        labels = [str(x) for x in list(values)]
+    except TypeError:
+        return None
+    if len(labels) != width:
+        return None
+    if all(label.strip().isdigit() for label in labels):
+        return None
+    return labels
+
+
 def _column_labels(adata: Any, width: int) -> list[str]:
-    """Best-effort names for the columns of ``.X``, from ``.var``."""
+    """Best-effort names for the columns of ``.X``, from ``.var``.
+
+    Named columns are checked before ``.var.index``, because Atlas returns a
+    default integer index alongside a ``name`` column holding the real
+    modality names.
+    """
     var = getattr(adata, "var", None)
     if var is not None:
-        for attr in ("index",):
-            idx = getattr(var, attr, None)
-            if idx is not None:
-                try:
-                    labels = [str(x) for x in list(idx)]
-                except TypeError:
-                    labels = []
-                if len(labels) == width:
-                    return labels
-        for col in ("name", "track_name", "modality", "feature", "output_type"):
+        for col in NAME_COLUMNS:
             try:
                 series = var[col]
             except (KeyError, TypeError, IndexError):
                 continue
-            try:
-                labels = [str(x) for x in list(series)]
-            except TypeError:
-                continue
-            if len(labels) == width:
+            labels = _usable_labels(series, width)
+            if labels is not None:
                 return labels
+
+        idx = getattr(var, "index", None)
+        if idx is not None:
+            labels = _usable_labels(idx, width)
+            if labels is not None:
+                return labels
+
     return [f"feature_{i}" for i in range(width)]
 
 
@@ -103,7 +125,8 @@ def quantile_to_percentile(quantile: float | None) -> float | None:
     """Convert a calibrated quantile in [0, 1] to a 'top N%' figure.
 
     A quantile near 1.0 means the variant scores above almost all others, so
-    the top-percentile figure is small.
+    the top-percentile figure is small. This is only a meaningful phrasing for
+    high quantiles; see ``quantile_to_rank`` for the unambiguous form.
     """
     q = _as_float(quantile)
     if q is None:
@@ -111,6 +134,22 @@ def quantile_to_percentile(quantile: float | None) -> float | None:
     if not 0.0 <= q <= 1.0:
         return None
     return round((1.0 - q) * 100.0, 4)
+
+
+def quantile_to_rank(quantile: float | None) -> float | None:
+    """Convert a calibrated quantile to a percentile rank in [0, 100].
+
+    A rank of 99.9 means the variant scores above 99.9% of variants; a rank of
+    1.2 means it scores above only 1.2% of them. Unlike 'top N%', this reads
+    correctly at both ends -- a low-scoring variant rendered as 'top 98.8%'
+    looks impressive while meaning the opposite.
+    """
+    q = _as_float(quantile)
+    if q is None:
+        return None
+    if not 0.0 <= q <= 1.0:
+        return None
+    return round(q * 100.0, 4)
 
 
 def extract_avi_score(result: Any) -> dict[str, Any]:
@@ -191,6 +230,7 @@ def summarize_atlas(result: Any, limit: int = 18) -> dict[str, Any]:
         "avi_raw": avi["raw"],
         "avi_quantile": avi["quantile"],
         "top_percentile": avi["top_percentile"],
+        "percentile_rank": quantile_to_rank(avi["quantile"]),
         "top_modality": features[0]["modality"] if features else None,
         "features": features,
         "scorers_returned": returned,
