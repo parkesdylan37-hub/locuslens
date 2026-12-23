@@ -7,7 +7,7 @@
   "gene_id": "ENSG00000119866",
   "description": "BCL11 transcription factor A [Source:HGNC Symbol;Acc:HGNC:13221]",
   "default_biosample": "K562",
-  "condition_curie": "UBERON:0000178_CL:0000558",
+  "condition_curie": "EFO:0002067",
   "window": {
     "chromosome": "chr2",
     "start": 60456000,

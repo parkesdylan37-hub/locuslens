@@ -7,7 +7,7 @@
   "gene_id": "ENSG00000244734",
   "description": "hemoglobin subunit beta [Source:HGNC Symbol;Acc:HGNC:4827]",
   "default_biosample": "K562",
-  "condition_curie": "UBERON:0000178_CL:0000558",
+  "condition_curie": "EFO:0002067",
   "window": {
     "chromosome": "chr11",
     "start": 5224800,

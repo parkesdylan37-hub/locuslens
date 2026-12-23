@@ -33,6 +33,13 @@ rules.
 - `getattr(obj, "field", None)` on a response you have not verified hides
   failures. Prefer explicit access that raises, or a parser that reports when
   it found nothing.
+- Condition strings in the locus fixtures must name a condition the model
+  actually supports. Check with
+  `scripts/curate_alphagenome.py --list-conditions --match <biosample>` before
+  inventing one. A composite CURIE such as `UBERON:0000178_CL:0000558` parses
+  client-side and is rejected by the server, so a local test proves nothing.
+  Cell lines are single `EFO:` terms (K562 is `EFO:0002067`), not a tissue
+  term paired with a cell-type term.
 - Atlas specifics: `AtlasClient.query_variant` returns
   `Mapping[str, anndata.AnnData]` keyed by scorer name — raw scores in `.X`,
   calibrated scores in the `quantiles` layer, feature names on `.var.index`.
