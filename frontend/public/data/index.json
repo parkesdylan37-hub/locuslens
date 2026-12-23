@@ -14,7 +14,7 @@
       "variant_count": 2,
       "ccre_count": 21,
       "loeuf": 2.7568015530888315,
-      "alphagenome_populated": false
+      "alphagenome_populated": true
     },
     {
       "symbol": "BCL11A",
@@ -28,7 +28,7 @@
       "variant_count": 1,
       "ccre_count": 120,
       "loeuf": 0.1125894236823782,
-      "alphagenome_populated": false
+      "alphagenome_populated": true
     },
     {
       "symbol": "CAPN3",
@@ -42,7 +42,7 @@
       "variant_count": 1,
       "ccre_count": 72,
       "loeuf": 0.9217985599505873,
-      "alphagenome_populated": false
+      "alphagenome_populated": true
     },
     {
       "symbol": "PCSK9",
@@ -56,7 +56,7 @@
       "variant_count": 2,
       "ccre_count": 57,
       "loeuf": 1.1441346736692857,
-      "alphagenome_populated": false
+      "alphagenome_populated": true
     }
   ]
 }

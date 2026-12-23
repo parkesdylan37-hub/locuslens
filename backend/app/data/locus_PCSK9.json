@@ -2698,13 +2698,133 @@
         "loeuf": 1.1441
       },
       "alphagenome": {
-        "status": "pending_api_key",
-        "message": "Run scripts/curate_alphagenome.py with ALPHAGENOME_API_KEY to populate live AlphaGenome 2 scores and 18-modality AVI attributions.",
-        "avi_phred": null,
-        "avi_raw": null,
-        "top_percentile": null,
-        "top_modality": null,
-        "features": []
+        "status": "populated",
+        "model": "AlphaGenome 2 + Atlas AVI",
+        "condition": "EFO:0001187",
+        "condition_requested": "EFO:0001187",
+        "condition_fallback": false,
+        "avi_raw": -0.19254,
+        "avi_quantile": 0.01197,
+        "top_percentile": 98.8034,
+        "percentile_rank": 1.197,
+        "top_modality": "CACTUS_241_WAY",
+        "features": [
+          {
+            "modality": "CACTUS_241_WAY",
+            "importance": -0.23738
+          },
+          {
+            "modality": "ALPHAMISSENSE",
+            "importance": 0.06323
+          },
+          {
+            "modality": "MERGED_SPLICING",
+            "importance": 0.00993
+          },
+          {
+            "modality": "MAX_ABS_CHIP_HISTONE",
+            "importance": 0.00458
+          },
+          {
+            "modality": "MAX_ABS_PROCAP",
+            "importance": 0.00429
+          },
+          {
+            "modality": "MAX_ABS_CAGE",
+            "importance": 0.00301
+          },
+          {
+            "modality": "MAX_ABS_DNASE",
+            "importance": 0.00273
+          },
+          {
+            "modality": "MAX_ABS_RNA_SEQ",
+            "importance": 0.00268
+          },
+          {
+            "modality": "MAX_ABS_ATAC",
+            "importance": 0.00188
+          },
+          {
+            "modality": "MAX_ABS_CONTACT_MAPS",
+            "importance": 0.0012
+          },
+          {
+            "modality": "MAX_ABS_CHIP_TF",
+            "importance": 0.00038
+          },
+          {
+            "modality": "MAX_ABS_POLYADENYLATION",
+            "importance": 0.0
+          },
+          {
+            "modality": "PROTEIN_TERMINATION",
+            "importance": 0.0
+          },
+          {
+            "modality": "START_LOST",
+            "importance": 0.0
+          },
+          {
+            "modality": "STOP_LOST",
+            "importance": 0.0
+          },
+          {
+            "modality": "PHASTCONS_470_WAY",
+            "importance": 0.0
+          },
+          {
+            "modality": "IS_INSERTION",
+            "importance": 0.0
+          },
+          {
+            "modality": "IS_DELETION",
+            "importance": 0.0
+          }
+        ],
+        "v2_scores": [
+          {
+            "output_type": "ATAC",
+            "raw_score": 0.01249,
+            "gene_name": "None",
+            "track_name": "EFO:0001187_ATAC-seq-encode-paired-ended",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "DNASE",
+            "raw_score": 0.0243,
+            "gene_name": "None",
+            "track_name": "EFO:0001187_DNase-seq-encode-paired-ended",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "RNA_SEQ",
+            "raw_score": 0.01453,
+            "gene_name": "PCSK9",
+            "track_name": "EFO:0001187_polyA plus RNA-seq-encode-paired-ended",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "SPLICE_SITES",
+            "raw_score": 0.00386,
+            "gene_name": "PCSK9",
+            "track_name": "EFO:0001187_donor",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "SPLICE_SITE_USAGE",
+            "raw_score": 0.00618,
+            "gene_name": "PCSK9",
+            "track_name": "EFO:0001187_polyA plus RNA-seq-encode",
+            "imputation_mode": "observed"
+          }
+        ],
+        "scorers_returned": [
+          "AVI_SCORE",
+          "AVI_SCORE_FEATURE_IMPORTANCE"
+        ],
+        "research_use_only": true,
+        "updated_at": "2026-12-23T20:11:48.837503+00:00"
       }
     },
     {
@@ -2787,13 +2907,119 @@
       },
       "vep": null,
       "alphagenome": {
-        "status": "pending_api_key",
-        "message": "Run scripts/curate_alphagenome.py with ALPHAGENOME_API_KEY to populate live AlphaGenome 2 scores and 18-modality AVI attributions.",
-        "avi_phred": null,
-        "avi_raw": null,
-        "top_percentile": null,
-        "top_modality": null,
-        "features": []
+        "status": "populated",
+        "model": "AlphaGenome 2 + Atlas AVI",
+        "condition": "EFO:0001187",
+        "condition_requested": "EFO:0001187",
+        "condition_fallback": false,
+        "avi_raw": -0.16167,
+        "avi_quantile": 0.01921,
+        "top_percentile": 98.0791,
+        "percentile_rank": 1.921,
+        "top_modality": "CACTUS_241_WAY",
+        "features": [
+          {
+            "modality": "CACTUS_241_WAY",
+            "importance": -0.13601
+          },
+          {
+            "modality": "MAX_ABS_DNASE",
+            "importance": 0.01208
+          },
+          {
+            "modality": "MAX_ABS_ATAC",
+            "importance": 0.00323
+          },
+          {
+            "modality": "MAX_ABS_CHIP_HISTONE",
+            "importance": 0.00206
+          },
+          {
+            "modality": "MAX_ABS_CAGE",
+            "importance": 0.00171
+          },
+          {
+            "modality": "MAX_ABS_CONTACT_MAPS",
+            "importance": 0.00158
+          },
+          {
+            "modality": "MAX_ABS_RNA_SEQ",
+            "importance": 0.00128
+          },
+          {
+            "modality": "MAX_ABS_CHIP_TF",
+            "importance": 0.00057
+          },
+          {
+            "modality": "MAX_ABS_PROCAP",
+            "importance": 0.00055
+          },
+          {
+            "modality": "PHASTCONS_470_WAY",
+            "importance": 0.00031
+          },
+          {
+            "modality": "MERGED_SPLICING",
+            "importance": 0.0
+          },
+          {
+            "modality": "MAX_ABS_POLYADENYLATION",
+            "importance": 0.0
+          },
+          {
+            "modality": "ALPHAMISSENSE",
+            "importance": 0.0
+          },
+          {
+            "modality": "PROTEIN_TERMINATION",
+            "importance": 0.0
+          },
+          {
+            "modality": "START_LOST",
+            "importance": 0.0
+          },
+          {
+            "modality": "STOP_LOST",
+            "importance": 0.0
+          },
+          {
+            "modality": "IS_INSERTION",
+            "importance": 0.0
+          },
+          {
+            "modality": "IS_DELETION",
+            "importance": 0.0
+          }
+        ],
+        "v2_scores": [
+          {
+            "output_type": "ATAC",
+            "raw_score": 0.00823,
+            "gene_name": "None",
+            "track_name": "EFO:0001187_ATAC-seq-encode-paired-ended",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "DNASE",
+            "raw_score": 0.00171,
+            "gene_name": "None",
+            "track_name": "EFO:0001187_DNase-seq-encode-paired-ended",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "RNA_SEQ",
+            "raw_score": 0.01263,
+            "gene_name": "ENSG00000287724",
+            "track_name": "EFO:0001187_polyA plus RNA-seq-encode-single-ended",
+            "imputation_mode": "observed"
+          }
+        ],
+        "scorers_returned": [
+          "AVI_SCORE",
+          "AVI_SCORE_FEATURE_IMPORTANCE"
+        ],
+        "research_use_only": true,
+        "updated_at": "2026-12-23T20:11:50.170796+00:00"
       }
     }
   ],
@@ -2814,7 +3040,17 @@
       "UCSC phyloP100way",
       "JASPAR 2024"
     ],
-    "alphagenome_populated": false,
-    "research_use_only": true
+    "alphagenome_populated": true,
+    "research_use_only": true,
+    "alphagenome_updated_at": "2026-12-23T20:11:50.672179+00:00"
+  },
+  "alphagenome_scan": {
+    "chromosome": "chr1",
+    "start": 55039510,
+    "end": 55039590,
+    "note": "Populated via AlphaGenome Atlas AVI query_interval",
+    "scorers_returned": [
+      "AVI_SCORE"
+    ]
   }
 }

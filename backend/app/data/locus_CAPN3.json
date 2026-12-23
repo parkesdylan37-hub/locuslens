@@ -2889,13 +2889,133 @@
         "loeuf": 0.89607
       },
       "alphagenome": {
-        "status": "pending_api_key",
-        "message": "Run scripts/curate_alphagenome.py with ALPHAGENOME_API_KEY to populate live AlphaGenome 2 scores and 18-modality AVI attributions.",
-        "avi_phred": null,
-        "avi_raw": null,
-        "top_percentile": null,
-        "top_modality": null,
-        "features": []
+        "status": "populated",
+        "model": "AlphaGenome 2 + Atlas AVI",
+        "condition": "UBERON:0001134",
+        "condition_requested": "UBERON:0001134",
+        "condition_fallback": false,
+        "avi_raw": 1.94205,
+        "avi_quantile": 0.99963,
+        "top_percentile": 0.0367,
+        "percentile_rank": 99.963,
+        "top_modality": "ALPHAMISSENSE",
+        "features": [
+          {
+            "modality": "ALPHAMISSENSE",
+            "importance": 0.81008
+          },
+          {
+            "modality": "CACTUS_241_WAY",
+            "importance": 0.53474
+          },
+          {
+            "modality": "MERGED_SPLICING",
+            "importance": 0.2672
+          },
+          {
+            "modality": "PHASTCONS_470_WAY",
+            "importance": 0.2273
+          },
+          {
+            "modality": "MAX_ABS_DNASE",
+            "importance": 0.06671
+          },
+          {
+            "modality": "MAX_ABS_ATAC",
+            "importance": 0.03258
+          },
+          {
+            "modality": "MAX_ABS_CAGE",
+            "importance": 0.02345
+          },
+          {
+            "modality": "MAX_ABS_CHIP_HISTONE",
+            "importance": 0.02325
+          },
+          {
+            "modality": "MAX_ABS_PROCAP",
+            "importance": 0.02086
+          },
+          {
+            "modality": "MAX_ABS_RNA_SEQ",
+            "importance": 0.00404
+          },
+          {
+            "modality": "MAX_ABS_POLYADENYLATION",
+            "importance": 0.00253
+          },
+          {
+            "modality": "MAX_ABS_CONTACT_MAPS",
+            "importance": 0.00169
+          },
+          {
+            "modality": "MAX_ABS_CHIP_TF",
+            "importance": 0.00036
+          },
+          {
+            "modality": "PROTEIN_TERMINATION",
+            "importance": 0.0
+          },
+          {
+            "modality": "START_LOST",
+            "importance": 0.0
+          },
+          {
+            "modality": "STOP_LOST",
+            "importance": 0.0
+          },
+          {
+            "modality": "IS_INSERTION",
+            "importance": 0.0
+          },
+          {
+            "modality": "IS_DELETION",
+            "importance": 0.0
+          }
+        ],
+        "v2_scores": [
+          {
+            "output_type": "ATAC",
+            "raw_score": 0.09753,
+            "gene_name": "None",
+            "track_name": "UBERON:0001134_ATAC-seq-encode-paired-ended",
+            "imputation_mode": "imputed_supported"
+          },
+          {
+            "output_type": "DNASE",
+            "raw_score": 0.13674,
+            "gene_name": "None",
+            "track_name": "UBERON:0001134_DNase-seq-encode-single-ended",
+            "imputation_mode": "imputed_supported"
+          },
+          {
+            "output_type": "RNA_SEQ",
+            "raw_score": -0.03426,
+            "gene_name": "ENSG00000258461",
+            "track_name": "UBERON:0001134_total RNA-seq-encode-paired-ended",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "SPLICE_SITES",
+            "raw_score": 0.01611,
+            "gene_name": "ENSG00000258461",
+            "track_name": "UBERON:0001134_acceptor",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "SPLICE_SITE_USAGE",
+            "raw_score": 0.07496,
+            "gene_name": "ENSG00000258461",
+            "track_name": "UBERON:0001134_polyA plus RNA-seq-gtex",
+            "imputation_mode": "imputed_exploratory"
+          }
+        ],
+        "scorers_returned": [
+          "AVI_SCORE",
+          "AVI_SCORE_FEATURE_IMPORTANCE"
+        ],
+        "research_use_only": true,
+        "updated_at": "2026-12-23T20:11:46.591907+00:00"
       }
     }
   ],
@@ -2916,7 +3036,17 @@
       "UCSC phyloP100way",
       "JASPAR 2024"
     ],
-    "alphagenome_populated": false,
-    "research_use_only": true
+    "alphagenome_populated": true,
+    "research_use_only": true,
+    "alphagenome_updated_at": "2026-12-23T20:11:47.186990+00:00"
+  },
+  "alphagenome_scan": {
+    "chromosome": "chr15",
+    "start": 42387760,
+    "end": 42387840,
+    "note": "Populated via AlphaGenome Atlas AVI query_interval",
+    "scorers_returned": [
+      "AVI_SCORE"
+    ]
   }
 }
