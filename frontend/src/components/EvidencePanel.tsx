@@ -99,8 +99,8 @@ export const EvidencePanel: React.FC<Props> = ({ locus, selectedVariant }) => {
                   <div className="metric-row">
                     <div className="metric-box">
                       <div className="metric-label">Consequence</div>
-                      <div className="metric-value" style={{ fontSize: 12.5 }}>
-                        {selectedVariant.vep.most_severe_consequence ?? '—'}
+                      <div className="metric-value" style={{ fontSize: 12 }}>
+                        {(selectedVariant.vep.most_severe_consequence ?? '—').replace(/_/g, ' ')}
                       </div>
                       <div className="metric-sub mono">
                         {selectedVariant.vep.amino_acids ? `AA: ${selectedVariant.vep.amino_acids}` : 'Non-coding'}
@@ -190,7 +190,7 @@ export const EvidencePanel: React.FC<Props> = ({ locus, selectedVariant }) => {
               type="text"
               className="query-input"
               style={{ paddingLeft: 12, marginBottom: 10 }}
-              placeholder="Filter ClinVar variants (e.g., splice, pathogenic, UTR, uncertain)..."
+              placeholder="Filter ClinVar (splice, pathogenic, UTR...)"
               value={cvFilter}
               onChange={(e) => setCvFilter(e.target.value)}
             />
@@ -198,10 +198,10 @@ export const EvidencePanel: React.FC<Props> = ({ locus, selectedVariant }) => {
               <table className="data-table">
                 <thead>
                   <tr>
-                    <th>ID</th>
-                    <th>Classification</th>
+                    <th style={{ width: 64 }}>ID</th>
+                    <th style={{ width: 112 }}>Class</th>
                     <th>HGVS / Title</th>
-                    <th>Consequence</th>
+                    <th style={{ width: 105 }}>Conseq.</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -217,14 +217,14 @@ export const EvidencePanel: React.FC<Props> = ({ locus, selectedVariant }) => {
                         </a>
                       </td>
                       <td>
-                        <span className={`badge ${clinvarBadge(cv.clinical_significance)}`}>
+                        <span className={`badge ${clinvarBadge(cv.clinical_significance)}`} style={{ whiteSpace: 'normal' }}>
                           {cv.clinical_significance}
                         </span>
                       </td>
-                      <td className="mono" style={{ fontSize: 11 }}>
+                      <td className="mono" style={{ fontSize: 10.5, overflowWrap: 'anywhere' }}>
                         {cv.title}
                       </td>
-                      <td style={{ fontSize: 11, color: 'var(--text-secondary)' }}>
+                      <td style={{ fontSize: 10.5, color: 'var(--text-secondary)', overflowWrap: 'anywhere' }}>
                         {cv.molecular_consequences.slice(0, 2).join(', ') || '—'}
                       </td>
                     </tr>

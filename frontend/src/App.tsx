@@ -61,6 +61,7 @@ export function App() {
 
   useEffect(() => {
     let cancelled = false;
+    setLoadError(null);
     fetchLocus(activeSymbol)
       .then((doc) => {
         if (cancelled) return;

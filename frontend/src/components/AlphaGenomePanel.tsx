@@ -153,13 +153,13 @@ export const AlphaGenomePanel: React.FC<Props> = ({
         )}
 
         <div className="ag-links">
-          <a className="btn btn-primary" href={atlasVariantUrl} target="_blank" rel="noreferrer">
-            Open in AlphaGenome Atlas <ExternalLink size={13} />
+          <a className="btn btn-sm btn-primary" href={atlasVariantUrl} target="_blank" rel="noreferrer">
+            Open in Atlas <ExternalLink size={12} />
           </a>
-          <a className="btn" href={atlasPredictionsUrl} target="_blank" rel="noreferrer">
-            REF vs ALT Track Predictions <ExternalLink size={13} />
+          <a className="btn btn-sm" href={atlasPredictionsUrl} target="_blank" rel="noreferrer">
+            REF vs ALT Tracks <ExternalLink size={12} />
           </a>
-          <a className="btn btn-ghost" href="https://alphagenome.google/api" target="_blank" rel="noreferrer">
+          <a className="btn btn-sm btn-ghost" href="https://alphagenome.google/api" target="_blank" rel="noreferrer">
             Get API Key
           </a>
         </div>
