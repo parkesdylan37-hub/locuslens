@@ -26,11 +26,11 @@ import json
 import os
 import shutil
 import sys
-import traceback
 from datetime import datetime, timezone
 from pathlib import Path
 
 import dotenv
+import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 FRONTEND_DATA = ROOT / "frontend" / "public" / "data"
@@ -38,7 +38,7 @@ BACKEND_DATA = ROOT / "backend" / "app" / "data"
 
 # Share the parsing logic with the FastAPI backend so the two cannot drift.
 sys.path.insert(0, str(ROOT / "backend"))
-from app.services.atlas_parsing import (  # noqa: E402
+from app.services.atlas_parsing import (
     AVI_FEATURE_SCORER,
     AVI_SCORER,
     summarize_atlas,
@@ -99,6 +99,51 @@ def list_scorers(api_key: str) -> None:
     )
 
 
+def list_conditions(api_key: str, pattern: str | None) -> None:
+    """Print the conditions AlphaGenome 2 actually supports.
+
+    The condition strings in the locus fixtures must match one of these. A
+    composite like 'UBERON:0000178_CL:0000558' parses fine client-side but is
+    rejected by the server unless that exact combination is supported.
+    """
+    from alphagenome.models.v2 import dna_client
+
+    dna = dna_client.create(api_key, timeout=60)
+    df = dna.supported_conditions()
+    if df is None or len(df) == 0:
+        print("The service returned no supported conditions.")
+        return
+
+    if pattern:
+        mask = df.apply(
+            lambda row: row.astype(str).str.contains(pattern, case=False, na=False).any(),
+            axis=1,
+        )
+        df = df[mask]
+        print(f"Supported conditions matching {pattern!r}: {len(df)}\n")
+    else:
+        print(f"Supported conditions: {len(df)} (use --match TEXT to filter)\n")
+
+    with pd.option_context("display.max_rows", 80, "display.width", 200):
+        print(df.head(80).to_string())
+
+
+def _error_payload(message: str) -> dict:
+    return {
+        "status": "error",
+        "message": message,
+        "features": [],
+        "v2_scores": [],
+        "research_use_only": True,
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+    }
+
+
+def _is_condition_error(exc: Exception) -> bool:
+    """True when the service rejected the condition specifically."""
+    return "condition" in str(exc).lower()
+
+
 def score_v2(dna, variant_scorers, genome_mod, dna_client, variant, condition) -> list[dict]:
     """Live AlphaGenome 2 multi-modality scoring, tidied to a small summary."""
     interval = variant.reference_interval.resize(dna_client.SEQUENCE_LENGTH_1MB)
@@ -108,16 +153,36 @@ def score_v2(dna, variant_scorers, genome_mod, dna_client, variant, condition) -
         for k in scorer_keys
         if k in variant_scorers.RECOMMENDED_VARIANT_SCORERS
     ]
-    scores = dna.score_variant(
-        interval=interval,
-        variant=variant,
-        condition=condition,
-        variant_scorers=scorers,
-    )
+    condition_used = condition
+    try:
+        scores = dna.score_variant(
+            interval=interval,
+            variant=variant,
+            condition=condition,
+            variant_scorers=scorers,
+        )
+    except Exception as exc:
+        if condition is None or not _is_condition_error(exc):
+            raise
+        # The condition is not in the model's supported set. Unconditioned
+        # predictions are still real and worth having; record the downgrade
+        # rather than discarding the variant.
+        print(
+            f"[warn] condition {condition!r} unsupported; retrying unconditioned",
+            file=sys.stderr,
+        )
+        condition_used = None
+        scores = dna.score_variant(
+            interval=interval,
+            variant=variant,
+            condition=None,
+            variant_scorers=scorers,
+        )
+
     df = variant_scorers.tidy_scores(scores, stringify_objects=True)
     # tidy_scores returns None when nothing survives filtering.
     if df is None or len(df) == 0 or "raw_score" not in df.columns:
-        return []
+        return [], condition_used
     out = []
     for out_type, grp in df.groupby("output_type"):
         best = grp.reindex(grp["raw_score"].abs().sort_values(ascending=False).index).iloc[0]
@@ -130,7 +195,7 @@ def score_v2(dna, variant_scorers, genome_mod, dna_client, variant, condition) -
                 "imputation_mode": str(best.get("imputation_mode", "")),
             }
         )
-    return out
+    return out, condition_used
 
 
 def enrich_locus(sym: str, api_key: str, scan_window: int) -> bool:
@@ -154,30 +219,40 @@ def enrich_locus(sym: str, api_key: str, scan_window: int) -> bool:
     for fv in doc.get("featured_variants", []):
         v_str = fv["id"]
         print(f"[query] {sym} {v_str} (condition={condition})")
+
         try:
             variant = genome.Variant.from_str(v_str)
+        except Exception as exc:
+            print(f"[error] {sym} {v_str}: unparseable variant: {exc}", file=sys.stderr)
+            fv["alphagenome"] = _error_payload(f"Unparseable variant: {exc}")
+            continue
 
-            avi_raw_response = atlas_client.query_variant(
-                variant,
-                requested_scorers=[AVI_SCORER, AVI_FEATURE_SCORER],
+        # The Atlas lookup and the AlphaGenome 2 scoring are independent
+        # requests. Keep their failures independent too, so a rejected
+        # condition in one does not discard a good result from the other.
+        errors: list[str] = []
+
+        try:
+            summary = summarize_atlas(
+                atlas_client.query_variant(
+                    variant,
+                    requested_scorers=[AVI_SCORER, AVI_FEATURE_SCORER],
+                )
             )
-            summary = summarize_atlas(avi_raw_response)
-            v2_summary = score_v2(
+        except Exception as exc:  # noqa: BLE001
+            print(f"[error] {sym} {v_str} atlas: {type(exc).__name__}: {exc}", file=sys.stderr)
+            errors.append(f"Atlas: {type(exc).__name__}: {exc}")
+            summary = summarize_atlas(None)
+
+        condition_used = condition
+        try:
+            v2_summary, condition_used = score_v2(
                 dna, variant_scorers, genome, dna_client, variant, condition
             )
         except Exception as exc:  # noqa: BLE001
-            # One bad variant must not abandon the run half-written.
-            print(f"[error] {sym} {v_str}: {type(exc).__name__}: {exc}", file=sys.stderr)
-            traceback.print_exc(limit=2, file=sys.stderr)
-            fv["alphagenome"] = {
-                "status": "error",
-                "message": f"{type(exc).__name__}: {exc}",
-                "features": [],
-                "v2_scores": [],
-                "research_use_only": True,
-                "updated_at": datetime.now(timezone.utc).isoformat(),
-            }
-            continue
+            print(f"[error] {sym} {v_str} scoring: {type(exc).__name__}: {exc}", file=sys.stderr)
+            errors.append(f"Scoring: {type(exc).__name__}: {exc}")
+            v2_summary = []
 
         populated = summary["populated"] or bool(v2_summary)
         any_populated = any_populated or populated
@@ -185,10 +260,19 @@ def enrich_locus(sym: str, api_key: str, scan_window: int) -> bool:
         if not populated:
             print(f"[empty] {sym} {v_str}: {summary.get('diagnostic', 'no scores')}", file=sys.stderr)
 
+        if populated:
+            status = "populated"
+        elif errors:
+            status = "error"
+        else:
+            status = "empty_response"
+
         fv["alphagenome"] = {
-            "status": "populated" if populated else "empty_response",
+            "status": status,
             "model": "AlphaGenome 2 + Atlas AVI",
-            "condition": condition,
+            "condition": condition_used,
+            "condition_requested": condition,
+            "condition_fallback": condition_used != condition,
             "avi_raw": summary["avi_raw"],
             "avi_quantile": summary["avi_quantile"],
             "top_percentile": summary["top_percentile"],
@@ -199,8 +283,17 @@ def enrich_locus(sym: str, api_key: str, scan_window: int) -> bool:
             "research_use_only": True,
             "updated_at": datetime.now(timezone.utc).isoformat(),
         }
+        messages = list(errors)
+        if condition_used != condition:
+            messages.append(
+                f"Condition {condition!r} is not supported by the model; "
+                "AlphaGenome 2 scores are unconditioned. Run --list-conditions "
+                "to find a supported condition for this biosample."
+            )
         if not populated and "diagnostic" in summary:
-            fv["alphagenome"]["message"] = summary["diagnostic"]
+            messages.append(summary["diagnostic"])
+        if messages:
+            fv["alphagenome"]["message"] = " | ".join(messages)
 
     # Optional dense AVI saturation scan around sequence window center
     sw = doc.get("sequence_window", {})
@@ -236,12 +329,18 @@ def main() -> None:
     parser.add_argument("--loci", nargs="+", default=["HBB", "BCL11A", "CAPN3", "PCSK9"])
     parser.add_argument("--scan-window", type=int, default=80, help="Centered bp window for saturation AVI scan (0 to disable).")
     parser.add_argument("--list-scorers", action="store_true", help="Probe which Atlas scorer names this key is served, then exit.")
+    parser.add_argument("--list-conditions", action="store_true", help="List the conditions AlphaGenome 2 supports, then exit.")
+    parser.add_argument("--match", help="Filter --list-conditions by this text (e.g. K562).")
     args = parser.parse_args()
 
     api_key = ensure_api_key()
 
     if args.list_scorers:
         list_scorers(api_key)
+        return
+
+    if args.list_conditions:
+        list_conditions(api_key, args.match)
         return
 
     record_license_notice()
