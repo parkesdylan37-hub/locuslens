@@ -7,7 +7,7 @@
   "gene_id": "ENSG00000169174",
   "description": "proprotein convertase subtilisin/kexin type 9 [Source:HGNC Symbol;Acc:HGNC:20001]",
   "default_biosample": "HepG2",
-  "condition_curie": "UBERON:0002107",
+  "condition_curie": "EFO:0001187",
   "window": {
     "chromosome": "chr1",
     "start": 55029000,
