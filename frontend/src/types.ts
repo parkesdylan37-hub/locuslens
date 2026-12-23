@@ -91,11 +91,19 @@ export interface AlphaGenomeV2Score {
 }
 
 export interface AlphaGenomeResult {
-  status: 'populated' | 'ok' | 'pending_api_key' | 'missing_api_key' | 'missing_sdk';
+  status:
+    | 'populated'
+    | 'ok'
+    | 'pending_api_key'
+    | 'missing_api_key'
+    | 'missing_sdk'
+    | 'empty_response'
+    | 'error';
   model?: string;
   condition?: string | null;
   message?: string;
-  avi_phred?: number | null;
+  /** Calibrated quantile in [0,1] from the Atlas 'quantiles' layer. */
+  avi_quantile?: number | null;
   avi_raw?: number | null;
   top_percentile?: number | null;
   top_modality?: string | null;
@@ -104,6 +112,8 @@ export interface AlphaGenomeResult {
   research_use_only?: boolean;
   terms_url?: string;
   register_url?: string;
+  /** Scorer names the Atlas service actually returned, for diagnostics. */
+  scorers_returned?: string[];
 }
 
 export interface FeaturedVariant {

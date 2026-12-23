@@ -66,10 +66,14 @@ export const AlphaGenomePanel: React.FC<Props> = ({
           <>
             <div className="metric-row">
               <div className="metric-box">
-                <div className="metric-label">AVI Phred</div>
-                <div className="metric-value">{ag.avi_phred?.toFixed(2) ?? '—'}</div>
+                <div className="metric-label">AVI Score</div>
+                <div className="metric-value">{ag.avi_raw?.toFixed(3) ?? '—'}</div>
                 <div className="metric-sub">
-                  {ag.top_percentile != null ? `Top ${ag.top_percentile}% SNVs` : 'Calibrated tail score'}
+                  {ag.top_percentile != null
+                    ? `Top ${ag.top_percentile}% of SNVs`
+                    : ag.avi_quantile != null
+                      ? `Quantile ${ag.avi_quantile.toFixed(4)}`
+                      : 'Uncalibrated raw score'}
                 </div>
               </div>
               <div className="metric-box">

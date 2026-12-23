@@ -68,7 +68,7 @@ export function buildMarkdownReport(opts: {
     '## AlphaGenome 2 & Atlas AVI',
     '',
     ag && (ag.status === 'populated' || ag.status === 'ok')
-      ? `- **AVI Phred:** ${ag.avi_phred ?? 'N/A'} (Top ${ag.top_percentile ?? 'N/A'}%)\n- **Top Modality:** ${ag.top_modality ?? 'N/A'}`
+      ? `- **AVI raw score:** ${ag.avi_raw ?? 'N/A'}${ag.top_percentile != null ? ` (top ${ag.top_percentile}% of SNVs)` : ''}\n- **Calibrated quantile:** ${ag.avi_quantile ?? 'N/A'}\n- **Top Modality:** ${ag.top_modality ?? 'N/A'}`
       : `- **Status:** \`${ag?.status ?? 'pending_api_key'}\` — Run \`scripts/curate_alphagenome.py\` or configure \`ALPHAGENOME_API_KEY\` on the FastAPI backend for live predictions.`,
     '',
   );
