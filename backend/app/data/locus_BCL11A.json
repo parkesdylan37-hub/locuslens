@@ -1,0 +1,3479 @@
+{
+  "symbol": "BCL11A",
+  "title": "BCL11A \u2014 +62 / +58 Erythroid Enhancer",
+  "category": "Enhancer Biology & Gene Editing",
+  "tagline": "Flagship non-coding CRISPR therapeutic locus: intronic erythroid enhancers harbor fetal-hemoglobin QTLs in an ultra-constrained transcription factor gene (LOEUF 0.11).",
+  "assembly": "GRCh38",
+  "gene_id": "ENSG00000119866",
+  "description": "BCL11 transcription factor A [Source:HGNC Symbol;Acc:HGNC:13221]",
+  "default_biosample": "K562",
+  "condition_curie": "UBERON:0000178_CL:0000558",
+  "window": {
+    "chromosome": "chr2",
+    "start": 60456000,
+    "end": 60555000
+  },
+  "structure": {
+    "transcript_id": "ENST00000642384",
+    "display_name": "BCL11A-213",
+    "biotype": "protein_coding",
+    "chromosome": "chr2",
+    "start": 60457194,
+    "end": 60553654,
+    "strand": "-",
+    "protein_id": "ENSP00000496168",
+    "protein_length": 835,
+    "cds_start": 60460404,
+    "cds_end": 60553270,
+    "exons": [
+      {
+        "id": "ENSE00001355365",
+        "start": 60457194,
+        "end": 60462424,
+        "length": 5231,
+        "exon_number": 4
+      },
+      {
+        "id": "ENSE00003686382",
+        "start": 60468732,
+        "end": 60468833,
+        "length": 102,
+        "exon_number": 3
+      },
+      {
+        "id": "ENSE00003690078",
+        "start": 60545971,
+        "end": 60546300,
+        "length": 330,
+        "exon_number": 2
+      },
+      {
+        "id": "ENSE00003820610",
+        "start": 60553216,
+        "end": 60553654,
+        "length": 439,
+        "exon_number": 1
+      }
+    ]
+  },
+  "gnomad_constraint": {
+    "pli": 0.99999999998296,
+    "oe_lof": 0.03576655476483071,
+    "oe_lof_upper": 0.1125894236823782,
+    "oe_mis": 0.7184706709817487,
+    "oe_mis_upper": 0.7612144706704922
+  },
+  "gtex_tissues": [
+    {
+      "tissue": "Skin_Not_Sun_Exposed_Suprapubic",
+      "ontology_id": "UBERON:0036149",
+      "median_tpm": 8.91,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Skin_Sun_Exposed_Lower_leg",
+      "ontology_id": "UBERON:8480050",
+      "median_tpm": 8.36,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Brain_Frontal_Cortex_BA9",
+      "ontology_id": "UBERON:0009834",
+      "median_tpm": 4.61,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Esophagus_Mucosa",
+      "ontology_id": "UBERON:0006920",
+      "median_tpm": 4.29,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Brain_Cortex",
+      "ontology_id": "UBERON:0001870",
+      "median_tpm": 4.21,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Spleen",
+      "ontology_id": "UBERON:0002106",
+      "median_tpm": 4.18,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Cells_EBV-transformed_lymphocytes",
+      "ontology_id": "EFO:0000572",
+      "median_tpm": 4.17,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Vagina",
+      "ontology_id": "UBERON:0000996",
+      "median_tpm": 3.52,
+      "dataset_id": "gtex_v10"
+    }
+  ],
+  "ccres": [
+    {
+      "accession": "EH38E2001300",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60448009,
+      "end": 60448278,
+      "dnase_z": 2.51,
+      "atac_z": 1.79,
+      "h3k4me3_z": 2.37,
+      "h3k27ac_z": 4.48,
+      "ctcf_z": 1.91
+    },
+    {
+      "accession": "EH38E3346233",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60448544,
+      "end": 60448774,
+      "dnase_z": 2.07,
+      "atac_z": 1.29,
+      "h3k4me3_z": 1.75,
+      "h3k27ac_z": 3.87,
+      "ctcf_z": 1.56
+    },
+    {
+      "accession": "EH38E3346234",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60450486,
+      "end": 60450696,
+      "dnase_z": 1.95,
+      "atac_z": 1.86,
+      "h3k4me3_z": 1.29,
+      "h3k27ac_z": 3.87,
+      "ctcf_z": 1.55
+    },
+    {
+      "accession": "EH38E2001302",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60450724,
+      "end": 60450982,
+      "dnase_z": 2.64,
+      "atac_z": 2.3,
+      "h3k4me3_z": 1.47,
+      "h3k27ac_z": 3.96,
+      "ctcf_z": 1.46
+    },
+    {
+      "accession": "EH38E4216977",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60453299,
+      "end": 60453634,
+      "dnase_z": 3.81,
+      "atac_z": 3.02,
+      "h3k4me3_z": 1.86,
+      "h3k27ac_z": 3.53,
+      "ctcf_z": 1.38
+    },
+    {
+      "accession": "EH38E3346235",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60453891,
+      "end": 60454238,
+      "dnase_z": 2.62,
+      "atac_z": 3.03,
+      "h3k4me3_z": 1.41,
+      "h3k27ac_z": 3.37,
+      "ctcf_z": 1.3
+    },
+    {
+      "accession": "EH38E3346236",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60454486,
+      "end": 60454704,
+      "dnase_z": 2.25,
+      "atac_z": 2.65,
+      "h3k4me3_z": 1.52,
+      "h3k27ac_z": 3.06,
+      "ctcf_z": 1.67
+    },
+    {
+      "accession": "EH38E2001306",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60456067,
+      "end": 60456247,
+      "dnase_z": 3.24,
+      "atac_z": 1.72,
+      "h3k4me3_z": 1.32,
+      "h3k27ac_z": 3.3,
+      "ctcf_z": 1.71
+    },
+    {
+      "accession": "EH38E3346237",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60456290,
+      "end": 60456588,
+      "dnase_z": 2.61,
+      "atac_z": 1.9,
+      "h3k4me3_z": 1.28,
+      "h3k27ac_z": 3.31,
+      "ctcf_z": 3.38
+    },
+    {
+      "accession": "EH38E2001308",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60459968,
+      "end": 60460250,
+      "dnase_z": 2.68,
+      "atac_z": 1.19,
+      "h3k4me3_z": 1.78,
+      "h3k27ac_z": 2.33,
+      "ctcf_z": 1.39
+    },
+    {
+      "accession": "EH38E3346238",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60460683,
+      "end": 60460892,
+      "dnase_z": 2.25,
+      "atac_z": 2.05,
+      "h3k4me3_z": 2.93,
+      "h3k27ac_z": 1.98,
+      "ctcf_z": 1.46
+    },
+    {
+      "accession": "EH38E3346239",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60460898,
+      "end": 60461247,
+      "dnase_z": 2.27,
+      "atac_z": 1.74,
+      "h3k4me3_z": 3.04,
+      "h3k27ac_z": 1.97,
+      "ctcf_z": 1.36
+    },
+    {
+      "accession": "EH38E3346240",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60461433,
+      "end": 60461759,
+      "dnase_z": 2.21,
+      "atac_z": 1.62,
+      "h3k4me3_z": 2.87,
+      "h3k27ac_z": 1.87,
+      "ctcf_z": 1.29
+    },
+    {
+      "accession": "EH38E3346241",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60461771,
+      "end": 60462043,
+      "dnase_z": 1.7,
+      "atac_z": 2.06,
+      "h3k4me3_z": 2.26,
+      "h3k27ac_z": 1.96,
+      "ctcf_z": 1.25
+    },
+    {
+      "accession": "EH38E3346242",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60463296,
+      "end": 60463643,
+      "dnase_z": 4.63,
+      "atac_z": 3.0,
+      "h3k4me3_z": 1.95,
+      "h3k27ac_z": 3.27,
+      "ctcf_z": 1.59
+    },
+    {
+      "accession": "EH38E3346243",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60463806,
+      "end": 60464053,
+      "dnase_z": 2.16,
+      "atac_z": 1.39,
+      "h3k4me3_z": 1.82,
+      "h3k27ac_z": 2.98,
+      "ctcf_z": 1.85
+    },
+    {
+      "accession": "EH38E3346244",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60464066,
+      "end": 60464267,
+      "dnase_z": 1.72,
+      "atac_z": 1.5,
+      "h3k4me3_z": 1.33,
+      "h3k27ac_z": 2.84,
+      "ctcf_z": 1.76
+    },
+    {
+      "accession": "EH38E3346245",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60465773,
+      "end": 60466049,
+      "dnase_z": 2.82,
+      "atac_z": 3.29,
+      "h3k4me3_z": 1.53,
+      "h3k27ac_z": 3.61,
+      "ctcf_z": 2.03
+    },
+    {
+      "accession": "EH38E3346246",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60466265,
+      "end": 60466582,
+      "dnase_z": 2.44,
+      "atac_z": 3.92,
+      "h3k4me3_z": 1.59,
+      "h3k27ac_z": 3.53,
+      "ctcf_z": 1.41
+    },
+    {
+      "accession": "EH38E3346247",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60468654,
+      "end": 60468978,
+      "dnase_z": 3.78,
+      "atac_z": 2.91,
+      "h3k4me3_z": 1.75,
+      "h3k27ac_z": 3.56,
+      "ctcf_z": 1.63
+    },
+    {
+      "accession": "EH38E4216978",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60468987,
+      "end": 60469337,
+      "dnase_z": 2.52,
+      "atac_z": 2.26,
+      "h3k4me3_z": 1.82,
+      "h3k27ac_z": 3.59,
+      "ctcf_z": 1.41
+    },
+    {
+      "accession": "EH38E3346248",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60469582,
+      "end": 60469910,
+      "dnase_z": 2.68,
+      "atac_z": 1.82,
+      "h3k4me3_z": 1.62,
+      "h3k27ac_z": 3.35,
+      "ctcf_z": 1.35
+    },
+    {
+      "accession": "EH38E3346249",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60470196,
+      "end": 60470380,
+      "dnase_z": 1.84,
+      "atac_z": 1.71,
+      "h3k4me3_z": 1.89,
+      "h3k27ac_z": 3.28,
+      "ctcf_z": 1.5
+    },
+    {
+      "accession": "EH38E2001318",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60470489,
+      "end": 60470698,
+      "dnase_z": 2.12,
+      "atac_z": 2.27,
+      "h3k4me3_z": 1.84,
+      "h3k27ac_z": 3.14,
+      "ctcf_z": 1.86
+    },
+    {
+      "accession": "EH38E3346250",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60471331,
+      "end": 60471585,
+      "dnase_z": 1.75,
+      "atac_z": 1.3,
+      "h3k4me3_z": 1.59,
+      "h3k27ac_z": 2.96,
+      "ctcf_z": 1.19
+    },
+    {
+      "accession": "EH38E3346251",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60472136,
+      "end": 60472479,
+      "dnase_z": 3.24,
+      "atac_z": 2.66,
+      "h3k4me3_z": 1.94,
+      "h3k27ac_z": 2.84,
+      "ctcf_z": 1.56
+    },
+    {
+      "accession": "EH38E4216979",
+      "group": "TF",
+      "chromosome": "chr2",
+      "start": 60472934,
+      "end": 60473284,
+      "dnase_z": 1.12,
+      "atac_z": 1.23,
+      "h3k4me3_z": 1.66,
+      "h3k27ac_z": 2.77,
+      "ctcf_z": 1.42
+    },
+    {
+      "accession": "EH38E3346252",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60473555,
+      "end": 60473899,
+      "dnase_z": 2.9,
+      "atac_z": 1.65,
+      "h3k4me3_z": 1.68,
+      "h3k27ac_z": 3.12,
+      "ctcf_z": 1.63
+    },
+    {
+      "accession": "EH38E3346253",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60474315,
+      "end": 60474641,
+      "dnase_z": 2.2,
+      "atac_z": 1.89,
+      "h3k4me3_z": 2.22,
+      "h3k27ac_z": 3.54,
+      "ctcf_z": 1.53
+    },
+    {
+      "accession": "EH38E3346254",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60474681,
+      "end": 60474923,
+      "dnase_z": 1.87,
+      "atac_z": 2.41,
+      "h3k4me3_z": 2.25,
+      "h3k27ac_z": 3.37,
+      "ctcf_z": 1.51
+    },
+    {
+      "accession": "EH38E2001322",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60475372,
+      "end": 60475620,
+      "dnase_z": 3.38,
+      "atac_z": 2.84,
+      "h3k4me3_z": 1.96,
+      "h3k27ac_z": 3.29,
+      "ctcf_z": 1.44
+    },
+    {
+      "accession": "EH38E3346255",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60475664,
+      "end": 60475856,
+      "dnase_z": 1.78,
+      "atac_z": 2.35,
+      "h3k4me3_z": 1.99,
+      "h3k27ac_z": 3.57,
+      "ctcf_z": 1.53
+    },
+    {
+      "accession": "EH38E3346256",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60476117,
+      "end": 60476273,
+      "dnase_z": 2.81,
+      "atac_z": 2.18,
+      "h3k4me3_z": 2.23,
+      "h3k27ac_z": 3.8,
+      "ctcf_z": 1.47
+    },
+    {
+      "accession": "EH38E3346257",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60476282,
+      "end": 60476559,
+      "dnase_z": 3.51,
+      "atac_z": 2.75,
+      "h3k4me3_z": 2.31,
+      "h3k27ac_z": 3.75,
+      "ctcf_z": 1.44
+    },
+    {
+      "accession": "EH38E2001324",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60476647,
+      "end": 60476815,
+      "dnase_z": 2.64,
+      "atac_z": 2.47,
+      "h3k4me3_z": 2.45,
+      "h3k27ac_z": 3.58,
+      "ctcf_z": 1.5
+    },
+    {
+      "accession": "EH38E4216980",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60476929,
+      "end": 60477276,
+      "dnase_z": 1.65,
+      "atac_z": 1.0,
+      "h3k4me3_z": 2.31,
+      "h3k27ac_z": 3.15,
+      "ctcf_z": 1.22
+    },
+    {
+      "accession": "EH38E3346258",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60477974,
+      "end": 60478143,
+      "dnase_z": 2.01,
+      "atac_z": 1.57,
+      "h3k4me3_z": 1.79,
+      "h3k27ac_z": 3.3,
+      "ctcf_z": 1.37
+    },
+    {
+      "accession": "EH38E3346259",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60478263,
+      "end": 60478494,
+      "dnase_z": 1.85,
+      "atac_z": 1.83,
+      "h3k4me3_z": 1.64,
+      "h3k27ac_z": 3.42,
+      "ctcf_z": 1.82
+    },
+    {
+      "accession": "EH38E3346260",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60478636,
+      "end": 60478984,
+      "dnase_z": 3.84,
+      "atac_z": 3.18,
+      "h3k4me3_z": 1.67,
+      "h3k27ac_z": 3.69,
+      "ctcf_z": 1.46
+    },
+    {
+      "accession": "EH38E3346261",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60479094,
+      "end": 60479412,
+      "dnase_z": 1.98,
+      "atac_z": 2.82,
+      "h3k4me3_z": 1.9,
+      "h3k27ac_z": 3.98,
+      "ctcf_z": 1.22
+    },
+    {
+      "accession": "EH38E4216981",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60479494,
+      "end": 60479669,
+      "dnase_z": 3.1,
+      "atac_z": 2.02,
+      "h3k4me3_z": 1.96,
+      "h3k27ac_z": 4.69,
+      "ctcf_z": 1.57
+    },
+    {
+      "accession": "EH38E2001327",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60479711,
+      "end": 60480027,
+      "dnase_z": 3.58,
+      "atac_z": 2.88,
+      "h3k4me3_z": 1.94,
+      "h3k27ac_z": 5.36,
+      "ctcf_z": 1.72
+    },
+    {
+      "accession": "EH38E2001328",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60480125,
+      "end": 60480287,
+      "dnase_z": 2.6,
+      "atac_z": 2.13,
+      "h3k4me3_z": 1.92,
+      "h3k27ac_z": 5.71,
+      "ctcf_z": 1.83
+    },
+    {
+      "accession": "EH38E3346262",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60480437,
+      "end": 60480787,
+      "dnase_z": 3.69,
+      "atac_z": 3.54,
+      "h3k4me3_z": 1.75,
+      "h3k27ac_z": 5.81,
+      "ctcf_z": 1.43
+    },
+    {
+      "accession": "EH38E3346263",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60481007,
+      "end": 60481258,
+      "dnase_z": 1.93,
+      "atac_z": 1.9,
+      "h3k4me3_z": 2.25,
+      "h3k27ac_z": 5.25,
+      "ctcf_z": 1.46
+    },
+    {
+      "accession": "EH38E4216982",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60481296,
+      "end": 60481642,
+      "dnase_z": 2.94,
+      "atac_z": 3.03,
+      "h3k4me3_z": 2.29,
+      "h3k27ac_z": 4.69,
+      "ctcf_z": 1.71
+    },
+    {
+      "accession": "EH38E3346265",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60481761,
+      "end": 60482008,
+      "dnase_z": 1.76,
+      "atac_z": 1.36,
+      "h3k4me3_z": 2.61,
+      "h3k27ac_z": 4.09,
+      "ctcf_z": 1.4
+    },
+    {
+      "accession": "EH38E3346266",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60482043,
+      "end": 60482258,
+      "dnase_z": 2.37,
+      "atac_z": 1.46,
+      "h3k4me3_z": 2.63,
+      "h3k27ac_z": 4.12,
+      "ctcf_z": 1.57
+    },
+    {
+      "accession": "EH38E2001331",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60482304,
+      "end": 60482462,
+      "dnase_z": 3.25,
+      "atac_z": 2.43,
+      "h3k4me3_z": 2.6,
+      "h3k27ac_z": 4.14,
+      "ctcf_z": 1.61
+    },
+    {
+      "accession": "EH38E3346267",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60483440,
+      "end": 60483790,
+      "dnase_z": 4.33,
+      "atac_z": 2.77,
+      "h3k4me3_z": 2.77,
+      "h3k27ac_z": 4.21,
+      "ctcf_z": 1.5
+    },
+    {
+      "accession": "EH38E3346268",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60484068,
+      "end": 60484406,
+      "dnase_z": 4.34,
+      "atac_z": 2.83,
+      "h3k4me3_z": 3.4,
+      "h3k27ac_z": 4.42,
+      "ctcf_z": 2.11
+    },
+    {
+      "accession": "EH38E3346269",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60484418,
+      "end": 60484599,
+      "dnase_z": 3.99,
+      "atac_z": 3.24,
+      "h3k4me3_z": 3.5,
+      "h3k27ac_z": 4.42,
+      "ctcf_z": 2.42
+    },
+    {
+      "accession": "EH38E3346270",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60484647,
+      "end": 60484914,
+      "dnase_z": 2.72,
+      "atac_z": 1.73,
+      "h3k4me3_z": 3.19,
+      "h3k27ac_z": 4.32,
+      "ctcf_z": 1.4
+    },
+    {
+      "accession": "EH38E3346271",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60485149,
+      "end": 60485423,
+      "dnase_z": 2.98,
+      "atac_z": 2.33,
+      "h3k4me3_z": 2.48,
+      "h3k27ac_z": 4.1,
+      "ctcf_z": 1.86
+    },
+    {
+      "accession": "EH38E2001337",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60485601,
+      "end": 60485809,
+      "dnase_z": 3.85,
+      "atac_z": 3.21,
+      "h3k4me3_z": 2.11,
+      "h3k27ac_z": 3.78,
+      "ctcf_z": 1.66
+    },
+    {
+      "accession": "EH38E2001338",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60485814,
+      "end": 60486018,
+      "dnase_z": 2.21,
+      "atac_z": 1.17,
+      "h3k4me3_z": 2.08,
+      "h3k27ac_z": 3.88,
+      "ctcf_z": 1.59
+    },
+    {
+      "accession": "EH38E2001339",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60486158,
+      "end": 60486356,
+      "dnase_z": 3.19,
+      "atac_z": 2.65,
+      "h3k4me3_z": 1.96,
+      "h3k27ac_z": 3.99,
+      "ctcf_z": 1.56
+    },
+    {
+      "accession": "EH38E3346272",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60486547,
+      "end": 60486877,
+      "dnase_z": 3.0,
+      "atac_z": 1.89,
+      "h3k4me3_z": 1.71,
+      "h3k27ac_z": 3.69,
+      "ctcf_z": 1.84
+    },
+    {
+      "accession": "EH38E3346273",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60487432,
+      "end": 60487736,
+      "dnase_z": 1.76,
+      "atac_z": 1.55,
+      "h3k4me3_z": 1.59,
+      "h3k27ac_z": 3.25,
+      "ctcf_z": 1.31
+    },
+    {
+      "accession": "EH38E2001342",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60488374,
+      "end": 60488574,
+      "dnase_z": 2.85,
+      "atac_z": 3.34,
+      "h3k4me3_z": 1.88,
+      "h3k27ac_z": 3.63,
+      "ctcf_z": 1.68
+    },
+    {
+      "accession": "EH38E3346274",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60489161,
+      "end": 60489333,
+      "dnase_z": 2.34,
+      "atac_z": 1.26,
+      "h3k4me3_z": 1.7,
+      "h3k27ac_z": 3.78,
+      "ctcf_z": 1.38
+    },
+    {
+      "accession": "EH38E3346275",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60489339,
+      "end": 60489606,
+      "dnase_z": 3.0,
+      "atac_z": 2.34,
+      "h3k4me3_z": 1.69,
+      "h3k27ac_z": 3.92,
+      "ctcf_z": 1.43
+    },
+    {
+      "accession": "EH38E3346276",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60490092,
+      "end": 60490353,
+      "dnase_z": 2.32,
+      "atac_z": 1.62,
+      "h3k4me3_z": 1.78,
+      "h3k27ac_z": 3.86,
+      "ctcf_z": 1.15
+    },
+    {
+      "accession": "EH38E2001345",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60490568,
+      "end": 60490741,
+      "dnase_z": 3.82,
+      "atac_z": 1.37,
+      "h3k4me3_z": 1.96,
+      "h3k27ac_z": 3.63,
+      "ctcf_z": 1.74
+    },
+    {
+      "accession": "EH38E2001346",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60490827,
+      "end": 60491157,
+      "dnase_z": 5.11,
+      "atac_z": 1.25,
+      "h3k4me3_z": 1.93,
+      "h3k27ac_z": 3.47,
+      "ctcf_z": 1.3
+    },
+    {
+      "accession": "EH38E3346277",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60491273,
+      "end": 60491534,
+      "dnase_z": 2.39,
+      "atac_z": 1.06,
+      "h3k4me3_z": 2.02,
+      "h3k27ac_z": 3.29,
+      "ctcf_z": 1.69
+    },
+    {
+      "accession": "EH38E4216983",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60491638,
+      "end": 60491825,
+      "dnase_z": 1.74,
+      "atac_z": 1.6,
+      "h3k4me3_z": 1.78,
+      "h3k27ac_z": 3.26,
+      "ctcf_z": 1.56
+    },
+    {
+      "accession": "EH38E4216984",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60492577,
+      "end": 60492926,
+      "dnase_z": 3.06,
+      "atac_z": 3.31,
+      "h3k4me3_z": 2.07,
+      "h3k27ac_z": 4.17,
+      "ctcf_z": 1.41
+    },
+    {
+      "accession": "EH38E2001351",
+      "group": "pELS",
+      "chromosome": "chr2",
+      "start": 60493934,
+      "end": 60494128,
+      "dnase_z": 3.54,
+      "atac_z": 1.44,
+      "h3k4me3_z": 2.0,
+      "h3k27ac_z": 3.95,
+      "ctcf_z": 1.53
+    },
+    {
+      "accession": "EH38E3346279",
+      "group": "pELS",
+      "chromosome": "chr2",
+      "start": 60494464,
+      "end": 60494690,
+      "dnase_z": 2.64,
+      "atac_z": 1.18,
+      "h3k4me3_z": 1.9,
+      "h3k27ac_z": 3.63,
+      "ctcf_z": 1.53
+    },
+    {
+      "accession": "EH38E2001353",
+      "group": "pELS",
+      "chromosome": "chr2",
+      "start": 60495301,
+      "end": 60495562,
+      "dnase_z": 4.6,
+      "atac_z": 4.04,
+      "h3k4me3_z": 1.69,
+      "h3k27ac_z": 3.33,
+      "ctcf_z": 1.22
+    },
+    {
+      "accession": "EH38E3346280",
+      "group": "pELS",
+      "chromosome": "chr2",
+      "start": 60496555,
+      "end": 60496796,
+      "dnase_z": 2.71,
+      "atac_z": 1.92,
+      "h3k4me3_z": 1.77,
+      "h3k27ac_z": 3.94,
+      "ctcf_z": 2.42
+    },
+    {
+      "accession": "EH38E3346281",
+      "group": "pELS",
+      "chromosome": "chr2",
+      "start": 60496800,
+      "end": 60497114,
+      "dnase_z": 2.72,
+      "atac_z": 1.52,
+      "h3k4me3_z": 1.73,
+      "h3k27ac_z": 3.93,
+      "ctcf_z": 1.48
+    },
+    {
+      "accession": "EH38E2001356",
+      "group": "pELS",
+      "chromosome": "chr2",
+      "start": 60497134,
+      "end": 60497355,
+      "dnase_z": 2.45,
+      "atac_z": 1.76,
+      "h3k4me3_z": 1.79,
+      "h3k27ac_z": 3.86,
+      "ctcf_z": 1.6
+    },
+    {
+      "accession": "EH38E3346282",
+      "group": "pELS",
+      "chromosome": "chr2",
+      "start": 60497426,
+      "end": 60497585,
+      "dnase_z": 2.59,
+      "atac_z": 1.72,
+      "h3k4me3_z": 1.62,
+      "h3k27ac_z": 3.73,
+      "ctcf_z": 2.49
+    },
+    {
+      "accession": "EH38E3346283",
+      "group": "pELS",
+      "chromosome": "chr2",
+      "start": 60497605,
+      "end": 60497758,
+      "dnase_z": 3.09,
+      "atac_z": 2.15,
+      "h3k4me3_z": 1.54,
+      "h3k27ac_z": 3.74,
+      "ctcf_z": 3.15
+    },
+    {
+      "accession": "EH38E2001359",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60498230,
+      "end": 60498580,
+      "dnase_z": 5.59,
+      "atac_z": 2.15,
+      "h3k4me3_z": 1.92,
+      "h3k27ac_z": 4.34,
+      "ctcf_z": 1.4
+    },
+    {
+      "accession": "EH38E4216985",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60498657,
+      "end": 60498811,
+      "dnase_z": 3.62,
+      "atac_z": 2.73,
+      "h3k4me3_z": 2.06,
+      "h3k27ac_z": 4.46,
+      "ctcf_z": 1.36
+    },
+    {
+      "accession": "EH38E4216986",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60498826,
+      "end": 60499151,
+      "dnase_z": 3.52,
+      "atac_z": 3.06,
+      "h3k4me3_z": 2.1,
+      "h3k27ac_z": 4.39,
+      "ctcf_z": 1.15
+    },
+    {
+      "accession": "EH38E4216987",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60499163,
+      "end": 60499325,
+      "dnase_z": 3.19,
+      "atac_z": 2.68,
+      "h3k4me3_z": 2.13,
+      "h3k27ac_z": 4.26,
+      "ctcf_z": 1.59
+    },
+    {
+      "accession": "EH38E2001362",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60499682,
+      "end": 60500012,
+      "dnase_z": 2.7,
+      "atac_z": 2.94,
+      "h3k4me3_z": 2.1,
+      "h3k27ac_z": 4.31,
+      "ctcf_z": 1.55
+    },
+    {
+      "accession": "EH38E3346285",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60500024,
+      "end": 60500220,
+      "dnase_z": 3.27,
+      "atac_z": 3.74,
+      "h3k4me3_z": 2.06,
+      "h3k27ac_z": 4.2,
+      "ctcf_z": 1.96
+    },
+    {
+      "accession": "EH38E3346286",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60500934,
+      "end": 60501204,
+      "dnase_z": 2.83,
+      "atac_z": 1.75,
+      "h3k4me3_z": 1.85,
+      "h3k27ac_z": 3.66,
+      "ctcf_z": 1.52
+    },
+    {
+      "accession": "EH38E3346287",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60502231,
+      "end": 60502420,
+      "dnase_z": 2.44,
+      "atac_z": 2.51,
+      "h3k4me3_z": 1.7,
+      "h3k27ac_z": 3.65,
+      "ctcf_z": 1.5
+    },
+    {
+      "accession": "EH38E4216988",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60502870,
+      "end": 60503132,
+      "dnase_z": 1.86,
+      "atac_z": 1.45,
+      "h3k4me3_z": 1.67,
+      "h3k27ac_z": 3.68,
+      "ctcf_z": 1.21
+    },
+    {
+      "accession": "EH38E4216989",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60503197,
+      "end": 60503512,
+      "dnase_z": 1.66,
+      "atac_z": 1.5,
+      "h3k4me3_z": 1.96,
+      "h3k27ac_z": 3.54,
+      "ctcf_z": 1.48
+    },
+    {
+      "accession": "EH38E3346288",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60504267,
+      "end": 60504456,
+      "dnase_z": 4.31,
+      "atac_z": 2.91,
+      "h3k4me3_z": 2.49,
+      "h3k27ac_z": 3.01,
+      "ctcf_z": 4.52
+    },
+    {
+      "accession": "EH38E3346289",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60505280,
+      "end": 60505581,
+      "dnase_z": 3.61,
+      "atac_z": 2.36,
+      "h3k4me3_z": 1.99,
+      "h3k27ac_z": 3.14,
+      "ctcf_z": 2.4
+    },
+    {
+      "accession": "EH38E4216990",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60505890,
+      "end": 60506216,
+      "dnase_z": 3.28,
+      "atac_z": 2.91,
+      "h3k4me3_z": 1.99,
+      "h3k27ac_z": 3.32,
+      "ctcf_z": 1.58
+    },
+    {
+      "accession": "EH38E2001368",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60506481,
+      "end": 60506675,
+      "dnase_z": 2.55,
+      "atac_z": 2.2,
+      "h3k4me3_z": 1.93,
+      "h3k27ac_z": 3.4,
+      "ctcf_z": 1.88
+    },
+    {
+      "accession": "EH38E2001369",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60506890,
+      "end": 60507234,
+      "dnase_z": 3.0,
+      "atac_z": 1.43,
+      "h3k4me3_z": 2.01,
+      "h3k27ac_z": 3.58,
+      "ctcf_z": 1.28
+    },
+    {
+      "accession": "EH38E2001370",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60507410,
+      "end": 60507743,
+      "dnase_z": 4.82,
+      "atac_z": 1.8,
+      "h3k4me3_z": 2.01,
+      "h3k27ac_z": 3.98,
+      "ctcf_z": 1.39
+    },
+    {
+      "accession": "EH38E3346291",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60507767,
+      "end": 60508104,
+      "dnase_z": 2.15,
+      "atac_z": 1.09,
+      "h3k4me3_z": 2.24,
+      "h3k27ac_z": 4.08,
+      "ctcf_z": 1.2
+    },
+    {
+      "accession": "EH38E3346292",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60508359,
+      "end": 60508707,
+      "dnase_z": 3.34,
+      "atac_z": 3.21,
+      "h3k4me3_z": 2.23,
+      "h3k27ac_z": 3.89,
+      "ctcf_z": 1.55
+    },
+    {
+      "accession": "EH38E4216991",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60508729,
+      "end": 60508969,
+      "dnase_z": 2.23,
+      "atac_z": 2.4,
+      "h3k4me3_z": 2.08,
+      "h3k27ac_z": 3.6,
+      "ctcf_z": 1.88
+    },
+    {
+      "accession": "EH38E2001373",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60509153,
+      "end": 60509434,
+      "dnase_z": 2.41,
+      "atac_z": 1.77,
+      "h3k4me3_z": 1.63,
+      "h3k27ac_z": 3.09,
+      "ctcf_z": 3.46
+    },
+    {
+      "accession": "EH38E4216992",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60509731,
+      "end": 60510025,
+      "dnase_z": 1.67,
+      "atac_z": 1.39,
+      "h3k4me3_z": 1.84,
+      "h3k27ac_z": 2.92,
+      "ctcf_z": 1.31
+    },
+    {
+      "accession": "EH38E2001374",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60510733,
+      "end": 60510952,
+      "dnase_z": 3.21,
+      "atac_z": 1.91,
+      "h3k4me3_z": 1.77,
+      "h3k27ac_z": 2.97,
+      "ctcf_z": 1.47
+    },
+    {
+      "accession": "EH38E2001375",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60510978,
+      "end": 60511218,
+      "dnase_z": 2.63,
+      "atac_z": 1.63,
+      "h3k4me3_z": 1.82,
+      "h3k27ac_z": 2.93,
+      "ctcf_z": 1.51
+    },
+    {
+      "accession": "EH38E3346293",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60511342,
+      "end": 60511510,
+      "dnase_z": 2.43,
+      "atac_z": 1.24,
+      "h3k4me3_z": 1.83,
+      "h3k27ac_z": 2.9,
+      "ctcf_z": 1.92
+    },
+    {
+      "accession": "EH38E3346294",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60511637,
+      "end": 60511804,
+      "dnase_z": 2.25,
+      "atac_z": 2.16,
+      "h3k4me3_z": 1.97,
+      "h3k27ac_z": 3.19,
+      "ctcf_z": 1.59
+    },
+    {
+      "accession": "EH38E3346295",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60511854,
+      "end": 60512094,
+      "dnase_z": 2.84,
+      "atac_z": 2.44,
+      "h3k4me3_z": 1.98,
+      "h3k27ac_z": 3.28,
+      "ctcf_z": 1.71
+    },
+    {
+      "accession": "EH38E3346296",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60512152,
+      "end": 60512399,
+      "dnase_z": 2.82,
+      "atac_z": 2.72,
+      "h3k4me3_z": 2.05,
+      "h3k27ac_z": 3.24,
+      "ctcf_z": 1.67
+    },
+    {
+      "accession": "EH38E2001380",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60512687,
+      "end": 60512937,
+      "dnase_z": 3.78,
+      "atac_z": 3.3,
+      "h3k4me3_z": 1.97,
+      "h3k27ac_z": 3.27,
+      "ctcf_z": 1.52
+    },
+    {
+      "accession": "EH38E3346297",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60513282,
+      "end": 60513496,
+      "dnase_z": 1.7,
+      "atac_z": 1.59,
+      "h3k4me3_z": 1.96,
+      "h3k27ac_z": 3.54,
+      "ctcf_z": 2.61
+    },
+    {
+      "accession": "EH38E3346298",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60514029,
+      "end": 60514342,
+      "dnase_z": 1.79,
+      "atac_z": 1.6,
+      "h3k4me3_z": 1.85,
+      "h3k27ac_z": 3.24,
+      "ctcf_z": 1.79
+    },
+    {
+      "accession": "EH38E2001382",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60514684,
+      "end": 60514885,
+      "dnase_z": 2.83,
+      "atac_z": 2.35,
+      "h3k4me3_z": 1.82,
+      "h3k27ac_z": 3.12,
+      "ctcf_z": 1.4
+    },
+    {
+      "accession": "EH38E3346299",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60514906,
+      "end": 60515065,
+      "dnase_z": 2.85,
+      "atac_z": 1.6,
+      "h3k4me3_z": 1.93,
+      "h3k27ac_z": 3.34,
+      "ctcf_z": 1.79
+    },
+    {
+      "accession": "EH38E3346300",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60515072,
+      "end": 60515260,
+      "dnase_z": 2.97,
+      "atac_z": 1.75,
+      "h3k4me3_z": 2.08,
+      "h3k27ac_z": 3.58,
+      "ctcf_z": 1.81
+    },
+    {
+      "accession": "EH38E2001384",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60515726,
+      "end": 60515994,
+      "dnase_z": 5.77,
+      "atac_z": 3.24,
+      "h3k4me3_z": 2.26,
+      "h3k27ac_z": 5.05,
+      "ctcf_z": 3.94
+    },
+    {
+      "accession": "EH38E2001385",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60515999,
+      "end": 60516195,
+      "dnase_z": 5.7,
+      "atac_z": 3.81,
+      "h3k4me3_z": 2.87,
+      "h3k27ac_z": 5.57,
+      "ctcf_z": 2.5
+    },
+    {
+      "accession": "EH38E2001386",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60516383,
+      "end": 60516641,
+      "dnase_z": 4.36,
+      "atac_z": 2.91,
+      "h3k4me3_z": 2.96,
+      "h3k27ac_z": 5.49,
+      "ctcf_z": 1.66
+    },
+    {
+      "accession": "EH38E2001387",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60516655,
+      "end": 60516815,
+      "dnase_z": 4.54,
+      "atac_z": 3.21,
+      "h3k4me3_z": 3.01,
+      "h3k27ac_z": 5.42,
+      "ctcf_z": 2.05
+    },
+    {
+      "accession": "EH38E3346301",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60516947,
+      "end": 60517100,
+      "dnase_z": 3.51,
+      "atac_z": 1.31,
+      "h3k4me3_z": 2.83,
+      "h3k27ac_z": 5.05,
+      "ctcf_z": 1.96
+    },
+    {
+      "accession": "EH38E2001389",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60517447,
+      "end": 60517782,
+      "dnase_z": 2.73,
+      "atac_z": 1.38,
+      "h3k4me3_z": 1.74,
+      "h3k27ac_z": 3.3,
+      "ctcf_z": 1.47
+    },
+    {
+      "accession": "EH38E4216993",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60518546,
+      "end": 60518770,
+      "dnase_z": 1.65,
+      "atac_z": 1.22,
+      "h3k4me3_z": 1.43,
+      "h3k27ac_z": 2.57,
+      "ctcf_z": 1.75
+    },
+    {
+      "accession": "EH38E2001390",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60519510,
+      "end": 60519860,
+      "dnase_z": 3.56,
+      "atac_z": 2.32,
+      "h3k4me3_z": 1.8,
+      "h3k27ac_z": 2.81,
+      "ctcf_z": 1.29
+    },
+    {
+      "accession": "EH38E3346302",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60520225,
+      "end": 60520465,
+      "dnase_z": 2.53,
+      "atac_z": 1.7,
+      "h3k4me3_z": 2.54,
+      "h3k27ac_z": 3.23,
+      "ctcf_z": 1.62
+    },
+    {
+      "accession": "EH38E2001391",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60520598,
+      "end": 60520847,
+      "dnase_z": 3.03,
+      "atac_z": 2.2,
+      "h3k4me3_z": 2.49,
+      "h3k27ac_z": 3.12,
+      "ctcf_z": 1.57
+    },
+    {
+      "accession": "EH38E3346303",
+      "group": "dELS",
+      "chromosome": "chr2",
+      "start": 60520934,
+      "end": 60521178,
+      "dnase_z": 2.17,
+      "atac_z": 1.29,
+      "h3k4me3_z": 2.25,
+      "h3k27ac_z": 2.96,
+      "ctcf_z": 1.67
+    }
+  ],
+  "sequence_window": {
+    "chromosome": "chr2",
+    "start": 60490750,
+    "end": 60491060,
+    "label": "BCL11A +62 erythroid enhancer (rs1427407)",
+    "sequence": "AAAGTACCAGCACAGCATGTGACATGATATTCATATATTCTAGGAATTCAACAAATAGCATATAAATGACTGATTTACCTTCCTAAAAGGGAAGTTATTTTTCCAAATATCATTTCTGTTCAAAATGGTAATTTTAACCTTCTTAGCACCCACAAACATTTCCCTTCTGATATCTACTTGAACTTTCAGATAAAAAAAAAAAAGCAAGTTGCAGTAACATGTTATGCTACACAAAGATTAGCATGAATATCCACCCTCTTTAAACAGCCACCCCACACCCTGGAGAAGAGCAAATGTGAAGTTTATGTGCC",
+    "conservation": [
+      {
+        "pos": 60490750,
+        "phylop": 0.695,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490751,
+        "phylop": 0.777,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490752,
+        "phylop": 0.695,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490753,
+        "phylop": -0.132,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490754,
+        "phylop": -0.297,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490755,
+        "phylop": 0.116,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490756,
+        "phylop": -0.545,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490757,
+        "phylop": -0.049,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490758,
+        "phylop": 0.281,
+        "phastcons": 0.063
+      },
+      {
+        "pos": 60490759,
+        "phylop": 0.447,
+        "phastcons": 0.252
+      },
+      {
+        "pos": 60490760,
+        "phylop": 0.447,
+        "phastcons": 0.394
+      },
+      {
+        "pos": 60490761,
+        "phylop": 3.339,
+        "phastcons": 0.583
+      },
+      {
+        "pos": 60490762,
+        "phylop": -2.363,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490763,
+        "phylop": 0.364,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490764,
+        "phylop": 0.364,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490765,
+        "phylop": 0.695,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490766,
+        "phylop": 0.364,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490767,
+        "phylop": -0.71,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490768,
+        "phylop": 0.529,
+        "phastcons": 0.126
+      },
+      {
+        "pos": 60490769,
+        "phylop": 1.604,
+        "phastcons": 0.22
+      },
+      {
+        "pos": 60490770,
+        "phylop": 1.521,
+        "phastcons": 0.22
+      },
+      {
+        "pos": 60490771,
+        "phylop": 1.521,
+        "phastcons": 0.031
+      },
+      {
+        "pos": 60490772,
+        "phylop": -0.462,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490773,
+        "phylop": -0.049,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490774,
+        "phylop": -0.38,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490775,
+        "phylop": 0.199,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 60490776,
+        "phylop": 0.695,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 60490777,
+        "phylop": 0.529,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 60490778,
+        "phylop": 1.356,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 60490779,
+        "phylop": -0.38,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490780,
+        "phylop": 0.281,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490781,
+        "phylop": 0.777,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 60490782,
+        "phylop": 0.199,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 60490783,
+        "phylop": -0.958,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490784,
+        "phylop": 0.86,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490785,
+        "phylop": 0.199,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490786,
+        "phylop": 0.447,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490787,
+        "phylop": -0.049,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490788,
+        "phylop": -0.462,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490789,
+        "phylop": -0.049,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490790,
+        "phylop": 0.281,
+        "phastcons": 0.024
+      },
+      {
+        "pos": 60490791,
+        "phylop": 0.86,
+        "phastcons": 0.087
+      },
+      {
+        "pos": 60490792,
+        "phylop": 0.034,
+        "phastcons": 0.11
+      },
+      {
+        "pos": 60490793,
+        "phylop": 1.025,
+        "phastcons": 0.283
+      },
+      {
+        "pos": 60490794,
+        "phylop": 0.86,
+        "phastcons": 0.315
+      },
+      {
+        "pos": 60490795,
+        "phylop": 0.777,
+        "phastcons": 0.331
+      },
+      {
+        "pos": 60490796,
+        "phylop": -0.049,
+        "phastcons": 0.339
+      },
+      {
+        "pos": 60490797,
+        "phylop": 0.612,
+        "phastcons": 0.425
+      },
+      {
+        "pos": 60490798,
+        "phylop": 0.447,
+        "phastcons": 0.457
+      },
+      {
+        "pos": 60490799,
+        "phylop": 3.504,
+        "phastcons": 0.677
+      },
+      {
+        "pos": 60490800,
+        "phylop": 1.273,
+        "phastcons": 0.614
+      },
+      {
+        "pos": 60490801,
+        "phylop": -0.793,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490802,
+        "phylop": 0.281,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490803,
+        "phylop": 0.695,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490804,
+        "phylop": 0.695,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490805,
+        "phylop": 0.034,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490806,
+        "phylop": 0.695,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490807,
+        "phylop": -0.132,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490808,
+        "phylop": -0.214,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490809,
+        "phylop": -0.297,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490810,
+        "phylop": -0.214,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490811,
+        "phylop": 0.199,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490812,
+        "phylop": 0.116,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490813,
+        "phylop": 0.364,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490814,
+        "phylop": 0.116,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490815,
+        "phylop": 0.529,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 60490816,
+        "phylop": 0.777,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 60490817,
+        "phylop": 0.86,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 60490818,
+        "phylop": 0.364,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490819,
+        "phylop": 0.447,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490820,
+        "phylop": -0.132,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490821,
+        "phylop": 0.034,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490822,
+        "phylop": 0.364,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 60490823,
+        "phylop": 0.943,
+        "phastcons": 0.039
+      },
+      {
+        "pos": 60490824,
+        "phylop": 0.529,
+        "phastcons": 0.039
+      },
+      {
+        "pos": 60490825,
+        "phylop": 0.529,
+        "phastcons": 0.039
+      },
+      {
+        "pos": 60490826,
+        "phylop": 0.447,
+        "phastcons": 0.031
+      },
+      {
+        "pos": 60490827,
+        "phylop": 0.199,
+        "phastcons": 0.031
+      },
+      {
+        "pos": 60490828,
+        "phylop": -0.049,
+        "phastcons": 0.047
+      },
+      {
+        "pos": 60490829,
+        "phylop": 0.943,
+        "phastcons": 0.142
+      },
+      {
+        "pos": 60490830,
+        "phylop": 1.604,
+        "phastcons": 0.157
+      },
+      {
+        "pos": 60490831,
+        "phylop": 0.447,
+        "phastcons": 0.126
+      },
+      {
+        "pos": 60490832,
+        "phylop": -0.793,
+        "phastcons": 0.102
+      },
+      {
+        "pos": 60490833,
+        "phylop": 0.281,
+        "phastcons": 0.433
+      },
+      {
+        "pos": 60490834,
+        "phylop": 1.438,
+        "phastcons": 0.906
+      },
+      {
+        "pos": 60490835,
+        "phylop": 1.521,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490836,
+        "phylop": 0.943,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490837,
+        "phylop": 1.438,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490838,
+        "phylop": 0.529,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490839,
+        "phylop": 0.364,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490840,
+        "phylop": 0.199,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490841,
+        "phylop": 0.943,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490842,
+        "phylop": 2.182,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490843,
+        "phylop": 0.943,
+        "phastcons": 0.929
+      },
+      {
+        "pos": 60490844,
+        "phylop": 0.199,
+        "phastcons": 0.37
+      },
+      {
+        "pos": 60490845,
+        "phylop": 0.281,
+        "phastcons": 0.22
+      },
+      {
+        "pos": 60490846,
+        "phylop": -0.214,
+        "phastcons": 0.134
+      },
+      {
+        "pos": 60490847,
+        "phylop": -0.214,
+        "phastcons": 0.173
+      },
+      {
+        "pos": 60490848,
+        "phylop": 3.091,
+        "phastcons": 0.969
+      },
+      {
+        "pos": 60490849,
+        "phylop": 0.447,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490850,
+        "phylop": 1.025,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490851,
+        "phylop": 0.034,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490852,
+        "phylop": 1.769,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490853,
+        "phylop": 0.116,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490854,
+        "phylop": 1.19,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490855,
+        "phylop": 1.19,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490856,
+        "phylop": 0.364,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490857,
+        "phylop": 0.529,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490858,
+        "phylop": 0.116,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490859,
+        "phylop": 0.695,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490860,
+        "phylop": 1.852,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490861,
+        "phylop": -0.049,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490862,
+        "phylop": 0.695,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490863,
+        "phylop": 1.19,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490864,
+        "phylop": 1.934,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490865,
+        "phylop": 1.852,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490866,
+        "phylop": 1.934,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490867,
+        "phylop": 2.595,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490868,
+        "phylop": -0.132,
+        "phastcons": 0.063
+      },
+      {
+        "pos": 60490869,
+        "phylop": -0.132,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 60490870,
+        "phylop": 0.695,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 60490871,
+        "phylop": 0.612,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 60490872,
+        "phylop": -0.214,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490873,
+        "phylop": 0.034,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 60490874,
+        "phylop": 2.347,
+        "phastcons": 0.189
+      },
+      {
+        "pos": 60490875,
+        "phylop": 0.281,
+        "phastcons": 0.189
+      },
+      {
+        "pos": 60490876,
+        "phylop": 0.612,
+        "phastcons": 0.205
+      },
+      {
+        "pos": 60490877,
+        "phylop": 0.281,
+        "phastcons": 0.197
+      },
+      {
+        "pos": 60490878,
+        "phylop": 0.612,
+        "phastcons": 0.197
+      },
+      {
+        "pos": 60490879,
+        "phylop": -0.132,
+        "phastcons": 0.189
+      },
+      {
+        "pos": 60490880,
+        "phylop": 2.347,
+        "phastcons": 0.953
+      },
+      {
+        "pos": 60490881,
+        "phylop": 0.116,
+        "phastcons": 0.961
+      },
+      {
+        "pos": 60490882,
+        "phylop": 1.934,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490883,
+        "phylop": 1.19,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490884,
+        "phylop": -0.38,
+        "phastcons": 0.913
+      },
+      {
+        "pos": 60490885,
+        "phylop": 1.604,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490886,
+        "phylop": 0.695,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490887,
+        "phylop": 3.256,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490888,
+        "phylop": 1.19,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490889,
+        "phylop": 1.356,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490890,
+        "phylop": 0.364,
+        "phastcons": 0.921
+      },
+      {
+        "pos": 60490891,
+        "phylop": 0.695,
+        "phastcons": 0.874
+      },
+      {
+        "pos": 60490892,
+        "phylop": 0.695,
+        "phastcons": 0.795
+      },
+      {
+        "pos": 60490893,
+        "phylop": -0.049,
+        "phastcons": 0.591
+      },
+      {
+        "pos": 60490894,
+        "phylop": 0.034,
+        "phastcons": 0.575
+      },
+      {
+        "pos": 60490895,
+        "phylop": 1.273,
+        "phastcons": 0.614
+      },
+      {
+        "pos": 60490896,
+        "phylop": 0.199,
+        "phastcons": 0.606
+      },
+      {
+        "pos": 60490897,
+        "phylop": 0.447,
+        "phastcons": 0.606
+      },
+      {
+        "pos": 60490898,
+        "phylop": 0.034,
+        "phastcons": 0.677
+      },
+      {
+        "pos": 60490899,
+        "phylop": 1.852,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490900,
+        "phylop": 3.174,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490901,
+        "phylop": 0.86,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490902,
+        "phylop": 1.108,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490903,
+        "phylop": 1.521,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490904,
+        "phylop": 3.752,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490905,
+        "phylop": 1.025,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490906,
+        "phylop": 1.934,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490907,
+        "phylop": 2.43,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490908,
+        "phylop": 2.678,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490909,
+        "phylop": 0.695,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490910,
+        "phylop": 1.19,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490911,
+        "phylop": 1.108,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490912,
+        "phylop": 1.19,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490913,
+        "phylop": -0.132,
+        "phastcons": 0.961
+      },
+      {
+        "pos": 60490914,
+        "phylop": 0.364,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490915,
+        "phylop": 3.339,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490916,
+        "phylop": 3.256,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490917,
+        "phylop": 0.695,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490918,
+        "phylop": 2.595,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490919,
+        "phylop": 1.686,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490920,
+        "phylop": 1.934,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490921,
+        "phylop": 2.43,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490922,
+        "phylop": 0.695,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490923,
+        "phylop": 1.934,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490924,
+        "phylop": 2.017,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490925,
+        "phylop": 1.273,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490926,
+        "phylop": 0.281,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490927,
+        "phylop": 0.116,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490928,
+        "phylop": 1.852,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490929,
+        "phylop": 2.678,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490930,
+        "phylop": 1.604,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490931,
+        "phylop": 2.43,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490932,
+        "phylop": 0.281,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490933,
+        "phylop": 0.364,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490934,
+        "phylop": 0.695,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490935,
+        "phylop": 0.199,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490936,
+        "phylop": 3.256,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490937,
+        "phylop": 0.943,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490938,
+        "phylop": 1.852,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490939,
+        "phylop": 2.43,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490940,
+        "phylop": 1.273,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490941,
+        "phylop": 0.943,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490942,
+        "phylop": 0.943,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490943,
+        "phylop": 1.108,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490944,
+        "phylop": 1.686,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490945,
+        "phylop": 1.521,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490946,
+        "phylop": 2.513,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490947,
+        "phylop": 3.918,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490948,
+        "phylop": 2.43,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490949,
+        "phylop": 3.918,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490950,
+        "phylop": -0.049,
+        "phastcons": 0.961
+      },
+      {
+        "pos": 60490951,
+        "phylop": 0.777,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490952,
+        "phylop": 1.025,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490953,
+        "phylop": 1.852,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490954,
+        "phylop": 1.769,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490955,
+        "phylop": 0.529,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490956,
+        "phylop": 2.43,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490957,
+        "phylop": 0.777,
+        "phastcons": 0.795
+      },
+      {
+        "pos": 60490958,
+        "phylop": 0.116,
+        "phastcons": 0.15
+      },
+      {
+        "pos": 60490959,
+        "phylop": -0.71,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60490960,
+        "phylop": 0.695,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 60490961,
+        "phylop": 0.364,
+        "phastcons": 0.031
+      },
+      {
+        "pos": 60490962,
+        "phylop": 0.447,
+        "phastcons": 0.055
+      },
+      {
+        "pos": 60490963,
+        "phylop": 0.034,
+        "phastcons": 0.071
+      },
+      {
+        "pos": 60490964,
+        "phylop": 0.86,
+        "phastcons": 0.748
+      },
+      {
+        "pos": 60490965,
+        "phylop": 1.19,
+        "phastcons": 0.803
+      },
+      {
+        "pos": 60490966,
+        "phylop": 1.273,
+        "phastcons": 0.811
+      },
+      {
+        "pos": 60490967,
+        "phylop": 1.356,
+        "phastcons": 0.803
+      },
+      {
+        "pos": 60490968,
+        "phylop": 1.19,
+        "phastcons": 0.732
+      },
+      {
+        "pos": 60490969,
+        "phylop": -1.206,
+        "phastcons": 0.449
+      },
+      {
+        "pos": 60490970,
+        "phylop": 3.009,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490971,
+        "phylop": 0.199,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490972,
+        "phylop": 2.099,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490973,
+        "phylop": 1.852,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490974,
+        "phylop": 2.099,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490975,
+        "phylop": 4.496,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490976,
+        "phylop": 0.364,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490977,
+        "phylop": 1.356,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490978,
+        "phylop": 0.364,
+        "phastcons": 0.953
+      },
+      {
+        "pos": 60490979,
+        "phylop": 0.777,
+        "phastcons": 0.937
+      },
+      {
+        "pos": 60490980,
+        "phylop": 0.034,
+        "phastcons": 0.921
+      },
+      {
+        "pos": 60490981,
+        "phylop": 0.199,
+        "phastcons": 0.929
+      },
+      {
+        "pos": 60490982,
+        "phylop": 1.356,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 60490983,
+        "phylop": 0.447,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490984,
+        "phylop": 3.504,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490985,
+        "phylop": 4.496,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490986,
+        "phylop": 4.165,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490987,
+        "phylop": 3.587,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490988,
+        "phylop": 3.587,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490989,
+        "phylop": 4.165,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490990,
+        "phylop": 1.438,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60490991,
+        "phylop": 0.529,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490992,
+        "phylop": 1.273,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60490993,
+        "phylop": 1.025,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60490994,
+        "phylop": 0.199,
+        "phastcons": 0.937
+      },
+      {
+        "pos": 60490995,
+        "phylop": 1.19,
+        "phastcons": 0.906
+      },
+      {
+        "pos": 60490996,
+        "phylop": 0.777,
+        "phastcons": 0.819
+      },
+      {
+        "pos": 60490997,
+        "phylop": 0.199,
+        "phastcons": 0.717
+      },
+      {
+        "pos": 60490998,
+        "phylop": 1.19,
+        "phastcons": 0.677
+      },
+      {
+        "pos": 60490999,
+        "phylop": -0.793,
+        "phastcons": 0.543
+      },
+      {
+        "pos": 60491000,
+        "phylop": 1.852,
+        "phastcons": 0.874
+      },
+      {
+        "pos": 60491001,
+        "phylop": 0.447,
+        "phastcons": 0.898
+      },
+      {
+        "pos": 60491002,
+        "phylop": 0.777,
+        "phastcons": 0.929
+      },
+      {
+        "pos": 60491003,
+        "phylop": 2.099,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60491004,
+        "phylop": 3.504,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491005,
+        "phylop": 3.504,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491006,
+        "phylop": 3.587,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60491007,
+        "phylop": 0.199,
+        "phastcons": 0.646
+      },
+      {
+        "pos": 60491008,
+        "phylop": -0.132,
+        "phastcons": 0.591
+      },
+      {
+        "pos": 60491009,
+        "phylop": -0.049,
+        "phastcons": 0.614
+      },
+      {
+        "pos": 60491010,
+        "phylop": 1.356,
+        "phastcons": 0.961
+      },
+      {
+        "pos": 60491011,
+        "phylop": 1.108,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60491012,
+        "phylop": 2.678,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491013,
+        "phylop": 2.595,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491014,
+        "phylop": 1.356,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491015,
+        "phylop": 4.083,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491016,
+        "phylop": 2.926,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491017,
+        "phylop": 0.777,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60491018,
+        "phylop": 3.504,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60491019,
+        "phylop": 0.612,
+        "phastcons": 0.835
+      },
+      {
+        "pos": 60491020,
+        "phylop": -0.049,
+        "phastcons": 0.583
+      },
+      {
+        "pos": 60491021,
+        "phylop": -0.132,
+        "phastcons": 0.583
+      },
+      {
+        "pos": 60491022,
+        "phylop": 1.108,
+        "phastcons": 0.819
+      },
+      {
+        "pos": 60491023,
+        "phylop": 0.447,
+        "phastcons": 0.874
+      },
+      {
+        "pos": 60491024,
+        "phylop": 1.769,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60491025,
+        "phylop": 2.099,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60491026,
+        "phylop": 0.116,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60491027,
+        "phylop": 2.099,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491028,
+        "phylop": 1.356,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491029,
+        "phylop": 2.099,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491030,
+        "phylop": -0.049,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60491031,
+        "phylop": 0.447,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60491032,
+        "phylop": 0.529,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60491033,
+        "phylop": 0.364,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 60491034,
+        "phylop": 1.852,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60491035,
+        "phylop": 1.604,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491036,
+        "phylop": 1.273,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491037,
+        "phylop": 1.356,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 60491038,
+        "phylop": 2.513,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 60491039,
+        "phylop": 0.281,
+        "phastcons": 0.811
+      },
+      {
+        "pos": 60491040,
+        "phylop": 0.695,
+        "phastcons": 0.756
+      },
+      {
+        "pos": 60491041,
+        "phylop": 0.612,
+        "phastcons": 0.669
+      },
+      {
+        "pos": 60491042,
+        "phylop": 1.19,
+        "phastcons": 0.606
+      },
+      {
+        "pos": 60491043,
+        "phylop": 0.281,
+        "phastcons": 0.102
+      },
+      {
+        "pos": 60491044,
+        "phylop": -2.693,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491045,
+        "phylop": -0.297,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491046,
+        "phylop": -0.462,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491047,
+        "phylop": 0.943,
+        "phastcons": 0.11
+      },
+      {
+        "pos": 60491048,
+        "phylop": 4.083,
+        "phastcons": 0.134
+      },
+      {
+        "pos": 60491049,
+        "phylop": -0.049,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491050,
+        "phylop": -0.462,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491051,
+        "phylop": 0.116,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491052,
+        "phylop": -0.132,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491053,
+        "phylop": -1.702,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491054,
+        "phylop": -0.132,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491055,
+        "phylop": -0.545,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491056,
+        "phylop": 0.116,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491057,
+        "phylop": -0.462,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491058,
+        "phylop": -0.049,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491059,
+        "phylop": 0.529,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 60491060,
+        "phylop": 0.199,
+        "phastcons": 0.0
+      }
+    ]
+  },
+  "clinvar_variants": [
+    {
+      "variant_id": "5050749",
+      "title": "NM_022893.4(BCL11A):c.1899dup (p.Lys634Ter)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2020/09/08 00:00",
+      "variation_type": "Duplication",
+      "molecular_consequences": [
+        "nonsense",
+        "intron variant"
+      ],
+      "phenotypes": [
+        "Intellectual disability"
+      ]
+    },
+    {
+      "variant_id": "5049857",
+      "title": "NM_022893.4(BCL11A):c.1009A>T (p.Ser337Cys)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "no assertion criteria provided",
+      "last_evaluated": "2025/02/28 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant",
+        "intron variant"
+      ],
+      "phenotypes": [
+        "Intellectual disability"
+      ]
+    },
+    {
+      "variant_id": "5049582",
+      "title": "NM_022893.4(BCL11A):c.84del (p.Asp28fs)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "no assertion criteria provided",
+      "last_evaluated": "2025/10/02 00:00",
+      "variation_type": "Deletion",
+      "molecular_consequences": [
+        "frameshift variant",
+        "5 prime UTR variant"
+      ],
+      "phenotypes": [
+        "Intellectual disability"
+      ]
+    },
+    {
+      "variant_id": "5049449",
+      "title": "NM_022893.4(BCL11A):c.1138G>T (p.Glu380Ter)",
+      "clinical_significance": "Pathogenic",
+      "review_status": "no assertion criteria provided",
+      "last_evaluated": "2024/11/20 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "nonsense",
+        "intron variant"
+      ],
+      "phenotypes": [
+        "Intellectual disability"
+      ]
+    },
+    {
+      "variant_id": "5049038",
+      "title": "NM_022893.4(BCL11A):c.1148del (p.Gly383fs)",
+      "clinical_significance": "Pathogenic",
+      "review_status": "no assertion criteria provided",
+      "last_evaluated": "2022/09/19 00:00",
+      "variation_type": "Deletion",
+      "molecular_consequences": [
+        "frameshift variant",
+        "intron variant"
+      ],
+      "phenotypes": [
+        "Intellectual disability"
+      ]
+    },
+    {
+      "variant_id": "5047785",
+      "title": "NM_022893.4(BCL11A):c.131A>T (p.Asp44Val)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "no assertion criteria provided",
+      "last_evaluated": "2025/01/14 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant",
+        "5 prime UTR variant"
+      ],
+      "phenotypes": [
+        "Genetic multiple congenital anomalies/dysmorphic syndrome with or without intellectual disability"
+      ]
+    },
+    {
+      "variant_id": "5047157",
+      "title": "NM_022893.4(BCL11A):c.808C>T (p.Pro270Ser)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/10/01 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant",
+        "intron variant"
+      ],
+      "phenotypes": [
+        "not provided"
+      ]
+    },
+    {
+      "variant_id": "5046341",
+      "title": "NM_022893.4(BCL11A):c.385+4086G>A",
+      "clinical_significance": "Likely benign",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2024/01/01 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "intron variant"
+      ],
+      "phenotypes": [
+        "not provided"
+      ]
+    },
+    {
+      "variant_id": "5046266",
+      "title": "NM_022893.4(BCL11A):c.1601T>A (p.Val534Glu)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/11/01 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant",
+        "intron variant"
+      ],
+      "phenotypes": [
+        "not provided"
+      ]
+    },
+    {
+      "variant_id": "5045576",
+      "title": "NM_022893.4(BCL11A):c.350C>G (p.Ser117Cys)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/11/01 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant",
+        "5 prime UTR variant"
+      ],
+      "phenotypes": [
+        "not provided"
+      ]
+    },
+    {
+      "variant_id": "5043003",
+      "title": "NM_022893.4(BCL11A):c.545C>T (p.Ala182Val)",
+      "clinical_significance": "Pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "1/01/01 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant",
+        "non-coding transcript variant"
+      ],
+      "phenotypes": [
+        "Hereditary persistence of fetal hemoglobin, intellectual disability syndrome"
+      ]
+    },
+    {
+      "variant_id": "5040558",
+      "title": "NM_022893.4(BCL11A):c.2060C>G (p.Ser687Trp)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/08/01 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant",
+        "intron variant"
+      ],
+      "phenotypes": [
+        "not provided"
+      ]
+    },
+    {
+      "variant_id": "5039103",
+      "title": "NM_022893.4(BCL11A):c.933C>T (p.Pro311=)",
+      "clinical_significance": "Likely benign",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/08/01 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "synonymous variant",
+        "intron variant"
+      ],
+      "phenotypes": [
+        "not provided"
+      ]
+    },
+    {
+      "variant_id": "5032833",
+      "title": "NM_022893.4(BCL11A):c.1164T>A (p.Phe388Leu)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/09/10 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant",
+        "intron variant"
+      ],
+      "phenotypes": [
+        "Inborn genetic diseases"
+      ]
+    },
+    {
+      "variant_id": "5032832",
+      "title": "NM_022893.4(BCL11A):c.485T>G (p.Ile162Ser)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/09/01 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant",
+        "non-coding transcript variant",
+        "intron variant"
+      ],
+      "phenotypes": [
+        "Inborn genetic diseases"
+      ]
+    }
+  ],
+  "featured_variants": [
+    {
+      "id": "chr2:60490908:T>G",
+      "rsid": "rs1427407",
+      "label": "BCL11A +62 enhancer (HbF GWAS sentinel)",
+      "role": "Distal Enhancer",
+      "chrom": "chr2",
+      "pos": 60490908,
+      "ref": "T",
+      "alt": "G",
+      "clinical_note": "Iconic non-coding variant disrupting erythroid TF occupancy (GATA1/TAL1 composite site) inside intron 2.",
+      "modalities": [
+        "RNA_SEQ",
+        "DNASE",
+        "CHIP_TF"
+      ],
+      "focus_tf": "GATA1",
+      "gnomad_rsid": "rs1427407",
+      "vep_file": "vep_rs1427407.json",
+      "vep_alt": "G",
+      "gnomad": {
+        "variant_id": "2-60490908-T-G",
+        "dataset": "genome",
+        "ac": 122917,
+        "an": 151946,
+        "af": 0.8089518644781699,
+        "homozygotes": 49925,
+        "popmax_faf95": 0.8375654200000003,
+        "popmax_population": "SAS",
+        "populations": [
+          {
+            "population": "SAS",
+            "ac": 4122,
+            "an": 4796,
+            "af": 0.859466
+          },
+          {
+            "population": "FIN",
+            "ac": 8944,
+            "an": 10552,
+            "af": 0.847612
+          },
+          {
+            "population": "NFE",
+            "ac": 57006,
+            "an": 67978,
+            "af": 0.838595
+          },
+          {
+            "population": "AMR",
+            "ac": 12048,
+            "an": 15280,
+            "af": 0.788482
+          },
+          {
+            "population": "EAS",
+            "ac": 4068,
+            "an": 5174,
+            "af": 0.786239
+          },
+          {
+            "population": "AFR",
+            "ac": 31670,
+            "an": 41390,
+            "af": 0.765161
+          },
+          {
+            "population": "MID",
+            "ac": 213,
+            "an": 292,
+            "af": 0.729452
+          },
+          {
+            "population": "ASJ",
+            "ac": 2488,
+            "an": 3470,
+            "af": 0.717003
+          }
+        ]
+      },
+      "vep": {
+        "most_severe_consequence": "intron_variant",
+        "transcript_id": "ENST00000642384",
+        "gene_symbol": "BCL11A",
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "amino_acids": null,
+        "sift_prediction": null,
+        "sift_score": null,
+        "polyphen_prediction": null,
+        "polyphen_score": null,
+        "alphamissense_class": null,
+        "alphamissense_score": null,
+        "conservation": 1.67,
+        "dosage_haplo": null,
+        "dosage_triplo": null,
+        "loeuf": 0.11259
+      },
+      "alphagenome": {
+        "status": "pending_api_key",
+        "message": "Run scripts/curate_alphagenome.py with ALPHAGENOME_API_KEY to populate live AlphaGenome 2 scores and 18-modality AVI attributions.",
+        "avi_phred": null,
+        "avi_raw": null,
+        "top_percentile": null,
+        "top_modality": null,
+        "features": []
+      }
+    }
+  ],
+  "recommended_motifs": [
+    "MA0035.5",
+    "MA0493.3",
+    "MA0139.2"
+  ],
+  "provenance": {
+    "generated_at": "2026-12-23T18:23:27.347353+00:00",
+    "sources": [
+      "Ensembl REST",
+      "ENCODE SCREEN",
+      "GTEx v10",
+      "gnomAD v4",
+      "ClinVar",
+      "dbSNP",
+      "UCSC phyloP100way",
+      "JASPAR 2024"
+    ],
+    "alphagenome_populated": false,
+    "research_use_only": true
+  }
+}

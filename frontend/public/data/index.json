@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-23T18:23:27.509219+00:00",
+  "assembly": "GRCh38",
+  "loci": [
+    {
+      "symbol": "HBB",
+      "title": "HBB \u2014 \u03b2-Globin Promoter & Coding Locus",
+      "category": "Hematology & Gene Regulation",
+      "tagline": "Classic regulatory & coding benchmark where promoter CACCC/KLF1 mutations alter transcription while Glu6Val (rs334) exemplifies polymerization beyond missense predictors.",
+      "chromosome": "chr11",
+      "start": 5224800,
+      "end": 5228200,
+      "default_biosample": "K562",
+      "variant_count": 2,
+      "ccre_count": 21,
+      "loeuf": 2.7568015530888315,
+      "alphagenome_populated": false
+    },
+    {
+      "symbol": "BCL11A",
+      "title": "BCL11A \u2014 +62 / +58 Erythroid Enhancer",
+      "category": "Enhancer Biology & Gene Editing",
+      "tagline": "Flagship non-coding CRISPR therapeutic locus: intronic erythroid enhancers harbor fetal-hemoglobin QTLs in an ultra-constrained transcription factor gene (LOEUF 0.11).",
+      "chromosome": "chr2",
+      "start": 60456000,
+      "end": 60555000,
+      "default_biosample": "K562",
+      "variant_count": 1,
+      "ccre_count": 120,
+      "loeuf": 0.1125894236823782,
+      "alphagenome_populated": false
+    },
+    {
+      "symbol": "CAPN3",
+      "title": "CAPN3 \u2014 Exon 4 Splicing & Expression Locus",
+      "category": "Splicing & Transcript Isoforms",
+      "tagline": "24-exon skeletal-muscle calpain locus ideal for paired splicing-junction (Sashimi) + continuous RNA-seq inspection under AlphaGenome 2.",
+      "chromosome": "chr15",
+      "start": 42358500,
+      "end": 42413500,
+      "default_biosample": "Muscle_Skeletal",
+      "variant_count": 1,
+      "ccre_count": 72,
+      "loeuf": 0.9217985599505873,
+      "alphagenome_populated": false
+    },
+    {
+      "symbol": "PCSK9",
+      "title": "PCSK9 \u2014 Cardiovascular Target & LoF Tolerance",
+      "category": "Drug Target Discovery",
+      "tagline": "Landmark PCSK9 inhibitor genetics showcase: natural loss-of-function tolerance (LOEUF 1.14) and protective R46L (rs11591147) in liver-expressed biology.",
+      "chromosome": "chr1",
+      "start": 55029000,
+      "end": 55066000,
+      "default_biosample": "HepG2",
+      "variant_count": 2,
+      "ccre_count": 57,
+      "loeuf": 1.1441346736692857,
+      "alphagenome_populated": false
+    }
+  ]
+}

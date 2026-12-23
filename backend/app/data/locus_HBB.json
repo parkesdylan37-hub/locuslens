@@ -1,0 +1,2266 @@
+{
+  "symbol": "HBB",
+  "title": "HBB \u2014 \u03b2-Globin Promoter & Coding Locus",
+  "category": "Hematology & Gene Regulation",
+  "tagline": "Classic regulatory & coding benchmark where promoter CACCC/KLF1 mutations alter transcription while Glu6Val (rs334) exemplifies polymerization beyond missense predictors.",
+  "assembly": "GRCh38",
+  "gene_id": "ENSG00000244734",
+  "description": "hemoglobin subunit beta [Source:HGNC Symbol;Acc:HGNC:4827]",
+  "default_biosample": "K562",
+  "condition_curie": "UBERON:0000178_CL:0000558",
+  "window": {
+    "chromosome": "chr11",
+    "start": 5224800,
+    "end": 5228200
+  },
+  "structure": {
+    "transcript_id": "ENST00000335295",
+    "display_name": "HBB-201",
+    "biotype": "protein_coding",
+    "chromosome": "chr11",
+    "start": 5225464,
+    "end": 5227071,
+    "strand": "-",
+    "protein_id": "ENSP00000333994",
+    "protein_length": 147,
+    "cds_start": 5225598,
+    "cds_end": 5227021,
+    "exons": [
+      {
+        "id": "ENSE00001600613",
+        "start": 5225464,
+        "end": 5225726,
+        "length": 263,
+        "exon_number": 3
+      },
+      {
+        "id": "ENSE00001057381",
+        "start": 5226577,
+        "end": 5226799,
+        "length": 223,
+        "exon_number": 2
+      },
+      {
+        "id": "ENSE00001829867",
+        "start": 5226930,
+        "end": 5227071,
+        "length": 142,
+        "exon_number": 1
+      }
+    ]
+  },
+  "gnomad_constraint": {
+    "pli": 1.8079594771996536e-09,
+    "oe_lof": 1.859090924900098,
+    "oe_lof_upper": 2.7568015530888315,
+    "oe_mis": 0.8814568205481088,
+    "oe_mis_upper": 1.006683709502891
+  },
+  "gtex_tissues": [
+    {
+      "tissue": "Whole_Blood",
+      "ontology_id": "UBERON:0013756",
+      "median_tpm": 207194.0,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Spleen",
+      "ontology_id": "UBERON:0002106",
+      "median_tpm": 2233.26,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Lung",
+      "ontology_id": "UBERON:0008952",
+      "median_tpm": 881.82,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Kidney_Medulla",
+      "ontology_id": "UBERON:0001293",
+      "median_tpm": 736.1,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Adipose_Visceral_Omentum",
+      "ontology_id": "UBERON:0010414",
+      "median_tpm": 416.14,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Kidney_Cortex",
+      "ontology_id": "UBERON:0001225",
+      "median_tpm": 328.71,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Pituitary",
+      "ontology_id": "UBERON:0000007",
+      "median_tpm": 319.62,
+      "dataset_id": "gtex_v10"
+    },
+    {
+      "tissue": "Brain_Spinal_cord_cervical_c-1",
+      "ontology_id": "UBERON:0006469",
+      "median_tpm": 297.29,
+      "dataset_id": "gtex_v10"
+    }
+  ],
+  "ccres": [
+    {
+      "accession": "EH38E4028466",
+      "group": "CA",
+      "chromosome": "chr11",
+      "start": 5223181,
+      "end": 5223527,
+      "dnase_z": 4.1,
+      "atac_z": 0.76,
+      "h3k4me3_z": 1.14,
+      "h3k27ac_z": 1.22,
+      "ctcf_z": 1.25
+    },
+    {
+      "accession": "EH38E4028467",
+      "group": "CA",
+      "chromosome": "chr11",
+      "start": 5223724,
+      "end": 5224006,
+      "dnase_z": 5.5,
+      "atac_z": 1.37,
+      "h3k4me3_z": 0.98,
+      "h3k27ac_z": 1.12,
+      "ctcf_z": 1.45
+    },
+    {
+      "accession": "EH38E2941856",
+      "group": "pELS",
+      "chromosome": "chr11",
+      "start": 5224200,
+      "end": 5224360,
+      "dnase_z": 5.67,
+      "atac_z": 0.96,
+      "h3k4me3_z": 1.39,
+      "h3k27ac_z": 1.97,
+      "ctcf_z": 1.89
+    },
+    {
+      "accession": "EH38E2941857",
+      "group": "PLS",
+      "chromosome": "chr11",
+      "start": 5224606,
+      "end": 5224887,
+      "dnase_z": 6.03,
+      "atac_z": 2.46,
+      "h3k4me3_z": 4.8,
+      "h3k27ac_z": 2.7,
+      "ctcf_z": 1.89
+    },
+    {
+      "accession": "EH38E2941858",
+      "group": "pELS",
+      "chromosome": "chr11",
+      "start": 5225149,
+      "end": 5225366,
+      "dnase_z": 5.5,
+      "atac_z": 3.67,
+      "h3k4me3_z": 5.55,
+      "h3k27ac_z": 2.67,
+      "ctcf_z": 2.61
+    },
+    {
+      "accession": "EH38E1516908",
+      "group": "pELS",
+      "chromosome": "chr11",
+      "start": 5225508,
+      "end": 5225850,
+      "dnase_z": 5.48,
+      "atac_z": 3.37,
+      "h3k4me3_z": 5.83,
+      "h3k27ac_z": 1.92,
+      "ctcf_z": 2.65
+    },
+    {
+      "accession": "EH38E1516909",
+      "group": "CA-H3K4me3",
+      "chromosome": "chr11",
+      "start": 5226506,
+      "end": 5226750,
+      "dnase_z": 5.67,
+      "atac_z": 1.76,
+      "h3k4me3_z": 4.22,
+      "h3k27ac_z": 1.4,
+      "ctcf_z": 1.75
+    },
+    {
+      "accession": "EH38E1516910",
+      "group": "PLS",
+      "chromosome": "chr11",
+      "start": 5226927,
+      "end": 5227275,
+      "dnase_z": 6.97,
+      "atac_z": 2.11,
+      "h3k4me3_z": 2.88,
+      "h3k27ac_z": 1.44,
+      "ctcf_z": 1.3
+    },
+    {
+      "accession": "EH38E2941859",
+      "group": "CA-H3K4me3",
+      "chromosome": "chr11",
+      "start": 5227694,
+      "end": 5228027,
+      "dnase_z": 4.69,
+      "atac_z": 1.4,
+      "h3k4me3_z": 2.0,
+      "h3k27ac_z": 1.56,
+      "ctcf_z": 1.51
+    },
+    {
+      "accession": "EH38E1516912",
+      "group": "pELS",
+      "chromosome": "chr11",
+      "start": 5228142,
+      "end": 5228328,
+      "dnase_z": 4.08,
+      "atac_z": 1.28,
+      "h3k4me3_z": 2.52,
+      "h3k27ac_z": 2.71,
+      "ctcf_z": 1.65
+    },
+    {
+      "accession": "EH38E2941860",
+      "group": "pELS",
+      "chromosome": "chr11",
+      "start": 5228600,
+      "end": 5228931,
+      "dnase_z": 3.51,
+      "atac_z": 0.75,
+      "h3k4me3_z": 3.0,
+      "h3k27ac_z": 4.04,
+      "ctcf_z": 1.44
+    },
+    {
+      "accession": "EH38E2941861",
+      "group": "pELS",
+      "chromosome": "chr11",
+      "start": 5228935,
+      "end": 5229198,
+      "dnase_z": 3.35,
+      "atac_z": 0.75,
+      "h3k4me3_z": 2.84,
+      "h3k27ac_z": 4.32,
+      "ctcf_z": 1.51
+    },
+    {
+      "accession": "EH38E2941862",
+      "group": "dELS",
+      "chromosome": "chr11",
+      "start": 5229412,
+      "end": 5229756,
+      "dnase_z": 4.07,
+      "atac_z": 3.08,
+      "h3k4me3_z": 2.73,
+      "h3k27ac_z": 4.92,
+      "ctcf_z": 1.39
+    },
+    {
+      "accession": "EH38E2941863",
+      "group": "dELS",
+      "chromosome": "chr11",
+      "start": 5229807,
+      "end": 5230123,
+      "dnase_z": 3.94,
+      "atac_z": 1.71,
+      "h3k4me3_z": 2.31,
+      "h3k27ac_z": 5.06,
+      "ctcf_z": 1.56
+    },
+    {
+      "accession": "EH38E2941864",
+      "group": "dELS",
+      "chromosome": "chr11",
+      "start": 5230299,
+      "end": 5230625,
+      "dnase_z": 3.65,
+      "atac_z": 0.76,
+      "h3k4me3_z": 2.0,
+      "h3k27ac_z": 4.9,
+      "ctcf_z": 1.48
+    },
+    {
+      "accession": "EH38E2941865",
+      "group": "dELS",
+      "chromosome": "chr11",
+      "start": 5230939,
+      "end": 5231242,
+      "dnase_z": 4.21,
+      "atac_z": 1.19,
+      "h3k4me3_z": 1.46,
+      "h3k27ac_z": 3.88,
+      "ctcf_z": 1.73
+    },
+    {
+      "accession": "EH38E2941866",
+      "group": "dELS",
+      "chromosome": "chr11",
+      "start": 5231297,
+      "end": 5231644,
+      "dnase_z": 4.28,
+      "atac_z": 1.39,
+      "h3k4me3_z": 1.29,
+      "h3k27ac_z": 3.03,
+      "ctcf_z": 1.45
+    },
+    {
+      "accession": "EH38E2941867",
+      "group": "dELS",
+      "chromosome": "chr11",
+      "start": 5232022,
+      "end": 5232251,
+      "dnase_z": 3.95,
+      "atac_z": 1.25,
+      "h3k4me3_z": 1.2,
+      "h3k27ac_z": 1.76,
+      "ctcf_z": 1.55
+    },
+    {
+      "accession": "EH38E4028468",
+      "group": "CA-TF",
+      "chromosome": "chr11",
+      "start": 5232333,
+      "end": 5232534,
+      "dnase_z": 4.16,
+      "atac_z": 2.32,
+      "h3k4me3_z": 1.18,
+      "h3k27ac_z": 1.26,
+      "ctcf_z": 1.61
+    },
+    {
+      "accession": "EH38E2941868",
+      "group": "CA-H3K4me3",
+      "chromosome": "chr11",
+      "start": 5232590,
+      "end": 5232807,
+      "dnase_z": 4.4,
+      "atac_z": 1.25,
+      "h3k4me3_z": 1.76,
+      "h3k27ac_z": 1.44,
+      "ctcf_z": 1.54
+    },
+    {
+      "accession": "EH38E2941869",
+      "group": "pELS",
+      "chromosome": "chr11",
+      "start": 5232888,
+      "end": 5233238,
+      "dnase_z": 5.07,
+      "atac_z": 1.33,
+      "h3k4me3_z": 1.86,
+      "h3k27ac_z": 1.87,
+      "ctcf_z": 1.63
+    }
+  ],
+  "sequence_window": {
+    "chromosome": "chr11",
+    "start": 5226900,
+    "end": 5227200,
+    "label": "HBB proximal promoter & exon 1",
+    "sequence": "TTAAACCTGTCTTGTAACCTTGATACCAACCTGCCCAGGGCCTCACCACCAACTTCATCCACGTTCACCTTGCCCCACAGGGCAGTAACGGCAGACTTCTCCTCAGGAGTCAGATGCACCATGGTGTCTGTTTGAGGTTGCTAGTGAACACAGTTGTGTCAGAAGCAAATGTAAGCAATAGATGGCTCTGCCCTGACTTTTATGCCCAGCCCTGGCTCCTGCCCTCCCTGCTCCTGGGAGTAGATTGGCCAACCCTAGGGTGTGGCTCCACAGGGTGAGGTCTAAGTGATGACAGCCGTAC",
+    "conservation": [
+      {
+        "pos": 5226900,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226901,
+        "phylop": -1.308,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226902,
+        "phylop": -1.784,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226903,
+        "phylop": -0.672,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226904,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226905,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226906,
+        "phylop": -1.625,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226907,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226908,
+        "phylop": 0.281,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226909,
+        "phylop": -1.308,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226910,
+        "phylop": -0.672,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226911,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226912,
+        "phylop": -0.99,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226913,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226914,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226915,
+        "phylop": 0.44,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226916,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226917,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226918,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226919,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226920,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226921,
+        "phylop": 0.281,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226922,
+        "phylop": 0.44,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226923,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226924,
+        "phylop": 1.076,
+        "phastcons": 0.024
+      },
+      {
+        "pos": 5226925,
+        "phylop": 2.665,
+        "phastcons": 0.047
+      },
+      {
+        "pos": 5226926,
+        "phylop": -0.672,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226927,
+        "phylop": -1.308,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226928,
+        "phylop": 7.908,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226929,
+        "phylop": 6.637,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226930,
+        "phylop": 6.637,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226931,
+        "phylop": 5.048,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226932,
+        "phylop": 3.459,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226933,
+        "phylop": 1.076,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226934,
+        "phylop": 0.599,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5226935,
+        "phylop": 2.029,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226936,
+        "phylop": 8.385,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226937,
+        "phylop": 5.684,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226938,
+        "phylop": 1.552,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226939,
+        "phylop": 7.114,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226940,
+        "phylop": 1.076,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 5226941,
+        "phylop": -0.036,
+        "phastcons": 0.953
+      },
+      {
+        "pos": 5226942,
+        "phylop": 5.366,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5226943,
+        "phylop": 1.076,
+        "phastcons": 0.669
+      },
+      {
+        "pos": 5226944,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226945,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226946,
+        "phylop": 2.824,
+        "phastcons": 0.063
+      },
+      {
+        "pos": 5226947,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226948,
+        "phylop": 7.114,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226949,
+        "phylop": 7.114,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226950,
+        "phylop": -0.036,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 5226951,
+        "phylop": 1.076,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226952,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226953,
+        "phylop": -1.943,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226954,
+        "phylop": 1.711,
+        "phastcons": 0.189
+      },
+      {
+        "pos": 5226955,
+        "phylop": 2.188,
+        "phastcons": 0.181
+      },
+      {
+        "pos": 5226956,
+        "phylop": -9.252,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226957,
+        "phylop": 0.44,
+        "phastcons": 0.134
+      },
+      {
+        "pos": 5226958,
+        "phylop": 4.254,
+        "phastcons": 0.685
+      },
+      {
+        "pos": 5226959,
+        "phylop": -1.308,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226960,
+        "phylop": 0.758,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226961,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226962,
+        "phylop": -4.009,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226963,
+        "phylop": 1.711,
+        "phastcons": 0.189
+      },
+      {
+        "pos": 5226964,
+        "phylop": 0.599,
+        "phastcons": 0.189
+      },
+      {
+        "pos": 5226965,
+        "phylop": -0.036,
+        "phastcons": 0.189
+      },
+      {
+        "pos": 5226966,
+        "phylop": 6.637,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226967,
+        "phylop": 1.394,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5226968,
+        "phylop": 0.122,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 5226969,
+        "phylop": 4.412,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226970,
+        "phylop": 5.525,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226971,
+        "phylop": -0.036,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 5226972,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226973,
+        "phylop": -0.672,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226974,
+        "phylop": 2.665,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 5226975,
+        "phylop": 1.552,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5226976,
+        "phylop": 5.366,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5226977,
+        "phylop": -1.625,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226978,
+        "phylop": 3.618,
+        "phastcons": 0.063
+      },
+      {
+        "pos": 5226979,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226980,
+        "phylop": 2.824,
+        "phastcons": 0.134
+      },
+      {
+        "pos": 5226981,
+        "phylop": -2.261,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226982,
+        "phylop": -5.598,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226983,
+        "phylop": -1.149,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226984,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226985,
+        "phylop": -3.214,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226986,
+        "phylop": 0.44,
+        "phastcons": 0.189
+      },
+      {
+        "pos": 5226987,
+        "phylop": 8.226,
+        "phastcons": 0.969
+      },
+      {
+        "pos": 5226988,
+        "phylop": 0.917,
+        "phastcons": 0.63
+      },
+      {
+        "pos": 5226989,
+        "phylop": -1.784,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226990,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226991,
+        "phylop": -1.149,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226992,
+        "phylop": -0.672,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226993,
+        "phylop": -1.466,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226994,
+        "phylop": -2.42,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5226995,
+        "phylop": 3.459,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5226996,
+        "phylop": 2.982,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226997,
+        "phylop": 4.095,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226998,
+        "phylop": 2.188,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5226999,
+        "phylop": 7.114,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227000,
+        "phylop": 5.207,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227001,
+        "phylop": -4.485,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227002,
+        "phylop": 0.599,
+        "phastcons": 0.102
+      },
+      {
+        "pos": 5227003,
+        "phylop": 2.506,
+        "phastcons": 0.205
+      },
+      {
+        "pos": 5227004,
+        "phylop": 1.394,
+        "phastcons": 0.055
+      },
+      {
+        "pos": 5227005,
+        "phylop": -1.466,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227006,
+        "phylop": 0.599,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227007,
+        "phylop": 1.076,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227008,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227009,
+        "phylop": -0.036,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 5227010,
+        "phylop": 4.254,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5227011,
+        "phylop": 4.571,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227012,
+        "phylop": 2.982,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5227013,
+        "phylop": -0.99,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 5227014,
+        "phylop": 2.506,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5227015,
+        "phylop": 0.917,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5227016,
+        "phylop": 1.394,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227017,
+        "phylop": 4.889,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227018,
+        "phylop": 3.936,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227019,
+        "phylop": 6.637,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227020,
+        "phylop": 7.908,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227021,
+        "phylop": 6.796,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227022,
+        "phylop": 0.122,
+        "phastcons": 0.488
+      },
+      {
+        "pos": 5227023,
+        "phylop": -0.036,
+        "phastcons": 0.472
+      },
+      {
+        "pos": 5227024,
+        "phylop": 6.796,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227025,
+        "phylop": 3.459,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227026,
+        "phylop": -1.308,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227027,
+        "phylop": 0.599,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227028,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227029,
+        "phylop": 0.44,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227030,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227031,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227032,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227033,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227034,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227035,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227036,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227037,
+        "phylop": 1.87,
+        "phastcons": 0.543
+      },
+      {
+        "pos": 5227038,
+        "phylop": 0.281,
+        "phastcons": 0.543
+      },
+      {
+        "pos": 5227039,
+        "phylop": 1.235,
+        "phastcons": 0.748
+      },
+      {
+        "pos": 5227040,
+        "phylop": 0.44,
+        "phastcons": 0.803
+      },
+      {
+        "pos": 5227041,
+        "phylop": 1.076,
+        "phastcons": 0.858
+      },
+      {
+        "pos": 5227042,
+        "phylop": 0.599,
+        "phastcons": 0.843
+      },
+      {
+        "pos": 5227043,
+        "phylop": 1.87,
+        "phastcons": 0.795
+      },
+      {
+        "pos": 5227044,
+        "phylop": -0.195,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 5227045,
+        "phylop": -0.354,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 5227046,
+        "phylop": 3.3,
+        "phastcons": 0.425
+      },
+      {
+        "pos": 5227047,
+        "phylop": 0.599,
+        "phastcons": 0.394
+      },
+      {
+        "pos": 5227048,
+        "phylop": 0.917,
+        "phastcons": 0.394
+      },
+      {
+        "pos": 5227049,
+        "phylop": 1.87,
+        "phastcons": 0.378
+      },
+      {
+        "pos": 5227050,
+        "phylop": 0.44,
+        "phastcons": 0.173
+      },
+      {
+        "pos": 5227051,
+        "phylop": 0.44,
+        "phastcons": 0.039
+      },
+      {
+        "pos": 5227052,
+        "phylop": -0.672,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227053,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227054,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227055,
+        "phylop": 1.552,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 5227056,
+        "phylop": -0.672,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227057,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227058,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227059,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227060,
+        "phylop": 2.347,
+        "phastcons": 0.039
+      },
+      {
+        "pos": 5227061,
+        "phylop": 0.122,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 5227062,
+        "phylop": 1.552,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 5227063,
+        "phylop": 0.599,
+        "phastcons": 0.016
+      },
+      {
+        "pos": 5227064,
+        "phylop": 0.917,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 5227065,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227066,
+        "phylop": 2.029,
+        "phastcons": 0.031
+      },
+      {
+        "pos": 5227067,
+        "phylop": 1.394,
+        "phastcons": 0.024
+      },
+      {
+        "pos": 5227068,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227069,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227070,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227071,
+        "phylop": 0.44,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227072,
+        "phylop": 0.281,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227073,
+        "phylop": 0.758,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227074,
+        "phylop": 0.917,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227075,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227076,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227077,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227078,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227079,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227080,
+        "phylop": 0.44,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227081,
+        "phylop": 0.281,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227082,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227083,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227084,
+        "phylop": -1.466,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227085,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227086,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227087,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227088,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227089,
+        "phylop": -0.99,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227090,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227091,
+        "phylop": -0.99,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227092,
+        "phylop": 0.599,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227093,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227094,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227095,
+        "phylop": -0.672,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227096,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227097,
+        "phylop": 2.029,
+        "phastcons": 0.984
+      },
+      {
+        "pos": 5227098,
+        "phylop": 4.254,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227099,
+        "phylop": 1.235,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5227100,
+        "phylop": 2.347,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227101,
+        "phylop": 2.188,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5227102,
+        "phylop": 0.917,
+        "phastcons": 0.874
+      },
+      {
+        "pos": 5227103,
+        "phylop": 0.44,
+        "phastcons": 0.465
+      },
+      {
+        "pos": 5227104,
+        "phylop": 1.394,
+        "phastcons": 0.071
+      },
+      {
+        "pos": 5227105,
+        "phylop": -0.672,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227106,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227107,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227108,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227109,
+        "phylop": 1.235,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227110,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227111,
+        "phylop": 1.552,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227112,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227113,
+        "phylop": 1.076,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227114,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227115,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227116,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227117,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227118,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227119,
+        "phylop": 1.552,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227120,
+        "phylop": 0.281,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227121,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227122,
+        "phylop": 0.599,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227123,
+        "phylop": 0.758,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227124,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227125,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227126,
+        "phylop": -1.466,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227127,
+        "phylop": -1.625,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227128,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227129,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227130,
+        "phylop": -0.99,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227131,
+        "phylop": 0.281,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227132,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227133,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227134,
+        "phylop": 0.758,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227135,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227136,
+        "phylop": -1.149,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227137,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227138,
+        "phylop": 1.711,
+        "phastcons": 0.449
+      },
+      {
+        "pos": 5227139,
+        "phylop": 0.599,
+        "phastcons": 0.803
+      },
+      {
+        "pos": 5227140,
+        "phylop": -0.036,
+        "phastcons": 0.795
+      },
+      {
+        "pos": 5227141,
+        "phylop": 0.281,
+        "phastcons": 0.827
+      },
+      {
+        "pos": 5227142,
+        "phylop": 2.824,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227143,
+        "phylop": 2.665,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227144,
+        "phylop": 2.824,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227145,
+        "phylop": 1.394,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227146,
+        "phylop": 3.936,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227147,
+        "phylop": 2.665,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5227148,
+        "phylop": 0.122,
+        "phastcons": 0.063
+      },
+      {
+        "pos": 5227149,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227150,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227151,
+        "phylop": -0.99,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227152,
+        "phylop": -1.625,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227153,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227154,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227155,
+        "phylop": -0.99,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227156,
+        "phylop": -0.195,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 5227157,
+        "phylop": 2.347,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5227158,
+        "phylop": 3.3,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227159,
+        "phylop": 1.711,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227160,
+        "phylop": 0.122,
+        "phastcons": 0.992
+      },
+      {
+        "pos": 5227161,
+        "phylop": 3.459,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227162,
+        "phylop": 0.44,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227163,
+        "phylop": 2.188,
+        "phastcons": 1.0
+      },
+      {
+        "pos": 5227164,
+        "phylop": 1.711,
+        "phastcons": 0.976
+      },
+      {
+        "pos": 5227165,
+        "phylop": -1.308,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227166,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227167,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227168,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227169,
+        "phylop": -2.42,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227170,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227171,
+        "phylop": -1.149,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227172,
+        "phylop": 1.711,
+        "phastcons": 0.134
+      },
+      {
+        "pos": 5227173,
+        "phylop": 1.235,
+        "phastcons": 0.126
+      },
+      {
+        "pos": 5227174,
+        "phylop": -0.672,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227175,
+        "phylop": -0.195,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 5227176,
+        "phylop": 1.711,
+        "phastcons": 0.402
+      },
+      {
+        "pos": 5227177,
+        "phylop": 0.917,
+        "phastcons": 0.409
+      },
+      {
+        "pos": 5227178,
+        "phylop": 0.599,
+        "phastcons": 0.402
+      },
+      {
+        "pos": 5227179,
+        "phylop": 1.394,
+        "phastcons": 0.394
+      },
+      {
+        "pos": 5227180,
+        "phylop": -3.532,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227181,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227182,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227183,
+        "phylop": -0.831,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227184,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227185,
+        "phylop": -0.195,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227186,
+        "phylop": -2.261,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227187,
+        "phylop": 0.44,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227188,
+        "phylop": -0.354,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227189,
+        "phylop": 1.552,
+        "phastcons": 0.039
+      },
+      {
+        "pos": 5227190,
+        "phylop": 0.599,
+        "phastcons": 0.031
+      },
+      {
+        "pos": 5227191,
+        "phylop": 0.599,
+        "phastcons": 0.008
+      },
+      {
+        "pos": 5227192,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227193,
+        "phylop": 0.122,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227194,
+        "phylop": 0.758,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227195,
+        "phylop": -0.99,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227196,
+        "phylop": 0.281,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227197,
+        "phylop": -0.513,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227198,
+        "phylop": 0.281,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227199,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      },
+      {
+        "pos": 5227200,
+        "phylop": -0.036,
+        "phastcons": 0.0
+      }
+    ]
+  },
+  "clinvar_variants": [
+    {
+      "variant_id": "5036841",
+      "title": "NM_000518.5(HBB):c.83C>G (p.Ala28Gly)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "1/01/01 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant"
+      ],
+      "phenotypes": [
+        "Sickle cell-hemoglobin SS disease"
+      ]
+    },
+    {
+      "variant_id": "5019560",
+      "title": "NM_000518.5(HBB):c.91_93-3del (p.Arg31=)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "1/01/01 00:00",
+      "variation_type": "Deletion",
+      "molecular_consequences": [
+        "splice acceptor variant",
+        "splice donor variant",
+        "no sequence alteration"
+      ],
+      "phenotypes": [
+        "Beta-thalassemia HBB/LCRB"
+      ]
+    },
+    {
+      "variant_id": "5008196",
+      "title": "NM_000518.5(HBB):c.11T>G (p.Leu4Arg)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/03/10 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant"
+      ],
+      "phenotypes": [
+        "not provided"
+      ]
+    },
+    {
+      "variant_id": "4974749",
+      "title": "GRCh38/hg38 11p15.4(chr11:4793595-7562692)x1",
+      "clinical_significance": "Pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2024/05/17 00:00",
+      "variation_type": "copy number loss",
+      "molecular_consequences": [],
+      "phenotypes": [
+        "See cases"
+      ]
+    },
+    {
+      "variant_id": "4910425",
+      "title": "NM_000518.5(HBB):c.-43C>T",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2022/06/05 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "5 prime UTR variant"
+      ],
+      "phenotypes": [
+        "HBB-related disorder"
+      ]
+    },
+    {
+      "variant_id": "4910421",
+      "title": "NM_000518.5(HBB):c.442T>G (p.Ter148Glu)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2024/09/10 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "stop lost"
+      ],
+      "phenotypes": [
+        "HBB-related disorder"
+      ]
+    },
+    {
+      "variant_id": "4910420",
+      "title": "NM_000518.5(HBB):c.*5G>T",
+      "clinical_significance": "Likely benign",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2019/10/25 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "3 prime UTR variant"
+      ],
+      "phenotypes": [
+        "not specified"
+      ]
+    },
+    {
+      "variant_id": "4910419",
+      "title": "NM_000518.5(HBB):c.*28T>G",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2024/01/31 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "3 prime UTR variant"
+      ],
+      "phenotypes": [
+        "not provided"
+      ]
+    },
+    {
+      "variant_id": "4851147",
+      "title": "GRCh37/hg19 11p15.4(chr11:5187270-5268465)x1",
+      "clinical_significance": "Pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "1/01/01 00:00",
+      "variation_type": "copy number loss",
+      "molecular_consequences": [],
+      "phenotypes": [
+        "not specified"
+      ]
+    },
+    {
+      "variant_id": "4848400",
+      "title": "NM_000518.5(HBB):c.316-12_316-7delinsCTCCTA",
+      "clinical_significance": "Pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/04/20 00:00",
+      "variation_type": "Indel",
+      "molecular_consequences": [
+        "intron variant"
+      ],
+      "phenotypes": [
+        "Beta thalassemia"
+      ]
+    },
+    {
+      "variant_id": "4847669",
+      "title": "NM_000518.5(HBB):c.327C>A (p.Asn109Lys)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/03/26 00:00",
+      "variation_type": "single nucleotide variant",
+      "molecular_consequences": [
+        "missense variant"
+      ],
+      "phenotypes": [
+        "Hemoglobinopathy"
+      ]
+    },
+    {
+      "variant_id": "4819685",
+      "title": "NM_000518.5(HBB):c.206_216del (p.Leu69fs)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2025/11/07 00:00",
+      "variation_type": "Deletion",
+      "molecular_consequences": [
+        "frameshift variant"
+      ],
+      "phenotypes": [
+        "Beta thalassemia"
+      ]
+    },
+    {
+      "variant_id": "4818706",
+      "title": "NM_000518.5(HBB):c.9_83del (p.Thr5_Leu29del)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/01/16 00:00",
+      "variation_type": "Deletion",
+      "molecular_consequences": [
+        "inframe_deletion"
+      ],
+      "phenotypes": [
+        "Beta thalassemia"
+      ]
+    },
+    {
+      "variant_id": "4818705",
+      "title": "NM_000518.5(HBB):c.55del (p.Lys18_Val19insTer)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2026/01/11 00:00",
+      "variation_type": "Deletion",
+      "molecular_consequences": [
+        "nonsense"
+      ],
+      "phenotypes": [
+        "Beta thalassemia"
+      ]
+    },
+    {
+      "variant_id": "4818704",
+      "title": "NM_000518.5(HBB):c.36dup (p.Thr13fs)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "last_evaluated": "2025/07/22 00:00",
+      "variation_type": "Duplication",
+      "molecular_consequences": [
+        "frameshift variant"
+      ],
+      "phenotypes": [
+        "Beta thalassemia"
+      ]
+    }
+  ],
+  "featured_variants": [
+    {
+      "id": "chr11:5227159:G>A",
+      "rsid": "rs33944208",
+      "label": "HBB -88 C>T (promoter CACCC/KLF1 box)",
+      "role": "Regulatory / Promoter",
+      "chrom": "chr11",
+      "pos": 5227159,
+      "ref": "G",
+      "alt": "A",
+      "clinical_note": "Classic \u03b2-thalassemia regulatory variant disrupting a conserved promoter motif.",
+      "modalities": [
+        "RNA_SEQ",
+        "DNASE",
+        "CHIP_TF"
+      ],
+      "focus_tf": "KLF1",
+      "gnomad_rsid": null,
+      "vep_file": "vep_rs33944208.json",
+      "vep_alt": "A",
+      "gnomad": null,
+      "vep": {
+        "most_severe_consequence": "5_prime_UTR_variant",
+        "transcript_id": "ENST00000335295",
+        "gene_symbol": "HBB",
+        "consequence_terms": [
+          "upstream_gene_variant"
+        ],
+        "amino_acids": null,
+        "sift_prediction": null,
+        "sift_score": null,
+        "polyphen_prediction": null,
+        "polyphen_score": null,
+        "alphamissense_class": null,
+        "alphamissense_score": null,
+        "conservation": 1.64,
+        "dosage_haplo": null,
+        "dosage_triplo": null,
+        "loeuf": null
+      },
+      "alphagenome": {
+        "status": "pending_api_key",
+        "message": "Run scripts/curate_alphagenome.py with ALPHAGENOME_API_KEY to populate live AlphaGenome 2 scores and 18-modality AVI attributions.",
+        "avi_phred": null,
+        "avi_raw": null,
+        "top_percentile": null,
+        "top_modality": null,
+        "features": []
+      }
+    },
+    {
+      "id": "chr11:5227002:T>A",
+      "rsid": "rs334",
+      "label": "HBB Glu7Val (sickle cell benchmark)",
+      "role": "Coding / Missense",
+      "chrom": "chr11",
+      "pos": 5227002,
+      "ref": "T",
+      "alt": "A",
+      "clinical_note": "AlphaMissense rates it likely_benign (0.2229) because it causes hemoglobin polymerization rather than loss of folding.",
+      "modalities": [
+        "RNA_SEQ",
+        "DNASE",
+        "SPLICE_JUNCTIONS"
+      ],
+      "focus_tf": "GATA1",
+      "gnomad_rsid": "rs334",
+      "vep_file": "vep_rs334.json",
+      "vep_alt": "A",
+      "gnomad": {
+        "variant_id": "11-5227002-T-A",
+        "dataset": "genome",
+        "ac": 1937,
+        "an": 152294,
+        "af": 0.012718820176763365,
+        "homozygotes": 9,
+        "popmax_faf95": 0.041886670000000015,
+        "popmax_population": "AFR",
+        "populations": [
+          {
+            "population": "AFR",
+            "ac": 1810,
+            "an": 41554,
+            "af": 0.043558
+          },
+          {
+            "population": "AMR",
+            "ac": 90,
+            "an": 15300,
+            "af": 0.005882
+          },
+          {
+            "population": "SAS",
+            "ac": 11,
+            "an": 4826,
+            "af": 0.002279
+          },
+          {
+            "population": "NFE",
+            "ac": 11,
+            "an": 68030,
+            "af": 0.000162
+          },
+          {
+            "population": "FIN",
+            "ac": 0,
+            "an": 10610,
+            "af": 0.0
+          },
+          {
+            "population": "EAS",
+            "ac": 0,
+            "an": 5186,
+            "af": 0.0
+          },
+          {
+            "population": "MID",
+            "ac": 0,
+            "an": 294,
+            "af": 0.0
+          },
+          {
+            "population": "ASJ",
+            "ac": 0,
+            "an": 3470,
+            "af": 0.0
+          }
+        ]
+      },
+      "vep": {
+        "most_severe_consequence": "missense_variant",
+        "transcript_id": "ENST00000335295",
+        "gene_symbol": "HBB",
+        "consequence_terms": [
+          "missense_variant"
+        ],
+        "amino_acids": "E/V",
+        "sift_prediction": "deleterious_low_confidence",
+        "sift_score": 0,
+        "polyphen_prediction": null,
+        "polyphen_score": null,
+        "alphamissense_class": "likely_benign",
+        "alphamissense_score": 0.2229,
+        "conservation": -0.753,
+        "dosage_haplo": null,
+        "dosage_triplo": null,
+        "loeuf": 2.7568
+      },
+      "alphagenome": {
+        "status": "pending_api_key",
+        "message": "Run scripts/curate_alphagenome.py with ALPHAGENOME_API_KEY to populate live AlphaGenome 2 scores and 18-modality AVI attributions.",
+        "avi_phred": null,
+        "avi_raw": null,
+        "top_percentile": null,
+        "top_modality": null,
+        "features": []
+      }
+    }
+  ],
+  "recommended_motifs": [
+    "MA0493.3",
+    "MA0035.5",
+    "MA0139.2"
+  ],
+  "provenance": {
+    "generated_at": "2026-12-23T18:23:27.332292+00:00",
+    "sources": [
+      "Ensembl REST",
+      "ENCODE SCREEN",
+      "GTEx v10",
+      "gnomAD v4",
+      "ClinVar",
+      "dbSNP",
+      "UCSC phyloP100way",
+      "JASPAR 2024"
+    ],
+    "alphagenome_populated": false,
+    "research_use_only": true
+  }
+}

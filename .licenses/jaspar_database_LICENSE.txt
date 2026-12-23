@@ -1,0 +1,1 @@
+JASPAR terms acknowledged: https://jaspar.elixir.no/ and https://jaspar.elixir.no/api/ (2026-12-23T18:19:23Z)

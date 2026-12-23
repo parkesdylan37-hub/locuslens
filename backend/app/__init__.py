@@ -1,0 +1,1 @@
+"""LocusLens FastAPI backend package."""
