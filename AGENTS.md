@@ -42,7 +42,8 @@ rules.
   term paired with a cell-type term.
 - Atlas specifics: `AtlasClient.query_variant` returns
   `Mapping[str, anndata.AnnData]` keyed by scorer name — raw scores in `.X`,
-  calibrated scores in the `quantiles` layer, feature names on `.var.index`.
+  calibrated scores in the `quantiles` layer, feature names in the `.var`
+  `name` column. `.var.index` is a default integer index, not a name.
   `variant_scorers.tidy_scores` may return `None`.
 
 ## Code layout

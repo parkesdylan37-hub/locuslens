@@ -480,6 +480,7 @@ def main() -> None:
                 "avi_phred": None,
                 "avi_raw": None,
                 "top_percentile": None,
+                "percentile_rank": None,
                 "top_modality": None,
                 "features": [],
             }
