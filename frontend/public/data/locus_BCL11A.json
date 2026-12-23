@@ -7,7 +7,7 @@
   "gene_id": "ENSG00000119866",
   "description": "BCL11 transcription factor A [Source:HGNC Symbol;Acc:HGNC:13221]",
   "default_biosample": "K562",
-  "condition_curie": "UBERON:0000178_CL:0000558",
+  "condition_curie": "EFO:0002067",
   "window": {
     "chromosome": "chr2",
     "start": 60456000,
@@ -3446,13 +3446,133 @@
         "loeuf": 0.11259
       },
       "alphagenome": {
-        "status": "pending_api_key",
-        "message": "Run scripts/curate_alphagenome.py with ALPHAGENOME_API_KEY to populate live AlphaGenome 2 scores and 18-modality AVI attributions.",
-        "avi_phred": null,
-        "avi_raw": null,
-        "top_percentile": null,
-        "top_modality": null,
-        "features": []
+        "status": "populated",
+        "model": "AlphaGenome 2 + Atlas AVI",
+        "condition": "EFO:0002067",
+        "condition_requested": "EFO:0002067",
+        "condition_fallback": false,
+        "avi_raw": 0.56859,
+        "avi_quantile": 0.99033,
+        "top_percentile": 0.9666,
+        "percentile_rank": 99.033,
+        "top_modality": "CACTUS_241_WAY",
+        "features": [
+          {
+            "modality": "CACTUS_241_WAY",
+            "importance": 0.41938
+          },
+          {
+            "modality": "PHASTCONS_470_WAY",
+            "importance": 0.13214
+          },
+          {
+            "modality": "MAX_ABS_CHIP_HISTONE",
+            "importance": 0.01448
+          },
+          {
+            "modality": "MAX_ABS_DNASE",
+            "importance": 0.00903
+          },
+          {
+            "modality": "MAX_ABS_ATAC",
+            "importance": 0.00898
+          },
+          {
+            "modality": "MAX_ABS_CAGE",
+            "importance": 0.00805
+          },
+          {
+            "modality": "MERGED_SPLICING",
+            "importance": 0.00648
+          },
+          {
+            "modality": "MAX_ABS_PROCAP",
+            "importance": 0.00602
+          },
+          {
+            "modality": "MAX_ABS_RNA_SEQ",
+            "importance": 0.00256
+          },
+          {
+            "modality": "MAX_ABS_POLYADENYLATION",
+            "importance": 0.0016
+          },
+          {
+            "modality": "MAX_ABS_CONTACT_MAPS",
+            "importance": 0.00113
+          },
+          {
+            "modality": "MAX_ABS_CHIP_TF",
+            "importance": -0.00058
+          },
+          {
+            "modality": "ALPHAMISSENSE",
+            "importance": 0.0
+          },
+          {
+            "modality": "PROTEIN_TERMINATION",
+            "importance": 0.0
+          },
+          {
+            "modality": "START_LOST",
+            "importance": 0.0
+          },
+          {
+            "modality": "STOP_LOST",
+            "importance": 0.0
+          },
+          {
+            "modality": "IS_INSERTION",
+            "importance": 0.0
+          },
+          {
+            "modality": "IS_DELETION",
+            "importance": 0.0
+          }
+        ],
+        "v2_scores": [
+          {
+            "output_type": "ATAC",
+            "raw_score": 0.04955,
+            "gene_name": "None",
+            "track_name": "EFO:0002067_ATAC-seq-encode-paired-ended",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "DNASE",
+            "raw_score": 0.0245,
+            "gene_name": "None",
+            "track_name": "EFO:0002067_DNase-seq-encode-paired-ended",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "RNA_SEQ",
+            "raw_score": 0.00612,
+            "gene_name": "BCL11A",
+            "track_name": "EFO:0002067_total RNA-seq-encode-paired-ended",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "SPLICE_SITES",
+            "raw_score": 0.00199,
+            "gene_name": "BCL11A",
+            "track_name": "EFO:0002067_donor",
+            "imputation_mode": "observed"
+          },
+          {
+            "output_type": "SPLICE_SITE_USAGE",
+            "raw_score": 0.00032,
+            "gene_name": "BCL11A",
+            "track_name": "EFO:0002067_total RNA-seq-encode",
+            "imputation_mode": "observed"
+          }
+        ],
+        "scorers_returned": [
+          "AVI_SCORE",
+          "AVI_SCORE_FEATURE_IMPORTANCE"
+        ],
+        "research_use_only": true,
+        "updated_at": "2026-12-23T20:11:44.502853+00:00"
       }
     }
   ],
@@ -3473,7 +3593,17 @@
       "UCSC phyloP100way",
       "JASPAR 2024"
     ],
-    "alphagenome_populated": false,
-    "research_use_only": true
+    "alphagenome_populated": true,
+    "research_use_only": true,
+    "alphagenome_updated_at": "2026-12-23T20:11:45.060309+00:00"
+  },
+  "alphagenome_scan": {
+    "chromosome": "chr2",
+    "start": 60490865,
+    "end": 60490945,
+    "note": "Populated via AlphaGenome Atlas AVI query_interval",
+    "scorers_returned": [
+      "AVI_SCORE"
+    ]
   }
 }

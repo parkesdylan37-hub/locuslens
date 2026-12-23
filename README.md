@@ -55,12 +55,44 @@ uv sync --extra dev
 uv run uvicorn app.main:app --reload --port 8000
 ```
 
-To enable **live AlphaGenome 2 + Atlas AVI scoring**, register for a non-commercial key at [alphagenome.google/api](https://alphagenome.google/api) and save it in `~/.env` (never commit keys!):
+### Enabling live AlphaGenome 2 + Atlas AVI scoring
+
+Register for a non-commercial key at [alphagenome.google/api](https://alphagenome.google/api).
+
+**1. Put the key in `~/.env`** — your home folder, *not* the project folder.
+The repo's `.gitignore` excludes `.env`, and the key is never sent to the
+browser.
+
+```bash
+# macOS / Linux
+echo 'ALPHAGENOME_API_KEY=your_key_here' >> ~/.env
+
+# Windows PowerShell
+Add-Content $HOME\.env 'ALPHAGENOME_API_KEY=your_key_here'
+```
+
+**2. Confirm which scorers your key is served.** Scorer names are set by the
+service, not by this repo, so check them before a full run:
+
 ```bash
 uv sync --extra alphagenome --extra dev
-# Add ALPHAGENOME_API_KEY=... to ~/.env
+uv run ../scripts/curate_alphagenome.py --list-scorers
+```
+
+If a scorer reports `returned NOTHING`, update `AVI_SCORER` /
+`AVI_FEATURE_SCORER` in `backend/app/services/atlas_parsing.py` to the names
+shown.
+
+**3. Populate the loci.** Start with one to check the output:
+
+```bash
+uv run ../scripts/curate_alphagenome.py --loci HBB
 uv run ../scripts/curate_alphagenome.py --loci HBB BCL11A CAPN3 PCSK9
 ```
+
+The script prints a per-locus summary and exits with status `2` if nothing
+was populated, so an empty run cannot pass unnoticed. Individual variant
+failures are recorded against that variant and do not abort the run.
 
 ### 3. Docker (Single Container)
 ```bash
@@ -91,6 +123,6 @@ All baseline locus fixtures in `frontend/public/data/` and `backend/app/data/` w
 - **ClinVar & dbSNP** (Benchmark variant classifications and GRCh38 SPDI coordinates)
 - **UCSC Genome Browser** (`phyloP100way` / `phastCons100way` vertebrate conservation)
 - **JASPAR 2024** (`GATA1`, `KLF1`, `CTCF`, `HNF4A` PFMs/PWMs)
-- **AlphaGenome 2 & Atlas** (Live SDK client + Atlas deep links; pending `ALPHAGENOME_API_KEY` for precomputed score enrichment)
+- **AlphaGenome 2 & Atlas** (Live SDK client + Atlas deep links; requires `ALPHAGENOME_API_KEY` for precomputed score enrichment)
 
 License terms notices are recorded under `.licenses/`. Source code is released under the [MIT License](LICENSE).

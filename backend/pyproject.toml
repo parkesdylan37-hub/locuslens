@@ -2,7 +2,6 @@
 name = "locuslens-backend"
 version = "0.1.0"
 description = "FastAPI backend for LocusLens — interactive regulatory variant exploration powered by AlphaGenome 2."
-readme = "../README.md"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115.0",

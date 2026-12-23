@@ -16,7 +16,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v4
       - name: Install dependencies
-        run: uv sync --extra dev
+        # The curation script imports pandas (alphagenome extra), and its tests import the script.
+        run: uv sync --extra dev --extra alphagenome
       - name: Lint (ruff)
         run: uv run ruff check app tests
       - name: Test (pytest)

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Activity, AlertTriangle, CheckCircle2, ExternalLink } from 'lucide-react';
 import type { DynamicVariantAnalysis, FeaturedVariant, LocusDocument } from '../types';
+import { describeRank, percentileRankOf } from '../utils/percentileRank';
 
 interface Props {
   locus: LocusDocument;
@@ -25,6 +26,7 @@ export const AlphaGenomePanel: React.FC<Props> = ({
   const maxImp = populated && ag.features.length
     ? Math.max(...ag.features.map((f) => Math.abs(f.importance)), 0.001)
     : 1;
+  const rank = ag ? percentileRankOf(ag) : null;
 
   return (
     <section className="panel" aria-label="AlphaGenome 2 variant impact and Atlas links">
@@ -66,10 +68,10 @@ export const AlphaGenomePanel: React.FC<Props> = ({
           <>
             <div className="metric-row">
               <div className="metric-box">
-                <div className="metric-label">AVI Phred</div>
-                <div className="metric-value">{ag.avi_phred?.toFixed(2) ?? '—'}</div>
+                <div className="metric-label">AVI Score</div>
+                <div className="metric-value">{ag.avi_raw?.toFixed(3) ?? '—'}</div>
                 <div className="metric-sub">
-                  {ag.top_percentile != null ? `Top ${ag.top_percentile}% SNVs` : 'Calibrated tail score'}
+                  {rank != null ? describeRank(rank) : 'Uncalibrated raw score'}
                 </div>
               </div>
               <div className="metric-box">
